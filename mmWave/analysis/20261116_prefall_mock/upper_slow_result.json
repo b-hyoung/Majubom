@@ -1,0 +1,427 @@
+{
+ "upper_body": {
+  "tracker": {
+   "auc_all": 0.713,
+   "auc_own": 0.72,
+   "missed_z": {
+    "s01#1": 0.67,
+    "s02#2": 0.93,
+    "s02#6": -0.32,
+    "s03#8": 2.69,
+    "s04#1": -0.28,
+    "s04#5": 0.45
+   },
+   "windows": {
+    "stumble": 403,
+    "normal": 1182
+   },
+   "noise_sway_cm": 5.11,
+   "noise_jump_cm": 4.38,
+   "points_kept_median": null
+  },
+  "U-fixed": {
+   "auc_all": 0.61,
+   "auc_own": 0.625,
+   "missed_z": {
+    "s01#1": -0.68,
+    "s02#2": 0.65,
+    "s02#6": 0.36,
+    "s03#8": 1.51,
+    "s04#1": 0.49,
+    "s04#5": 1.96
+   },
+   "windows": {
+    "stumble": 403,
+    "normal": 1182
+   },
+   "noise_sway_cm": 6.77,
+   "noise_jump_cm": 5.64,
+   "points_kept_median": 32.0
+  },
+  "U-fixed +3": {
+   "auc_all": 0.639,
+   "auc_own": 0.652,
+   "missed_z": {
+    "s01#1": -0.09,
+    "s02#2": 0.59,
+    "s02#6": 0.7,
+    "s03#8": 2.35,
+    "s04#1": 0.55,
+    "s04#5": 2.92
+   },
+   "windows": {
+    "stumble": 403,
+    "normal": 1182
+   },
+   "noise_sway_cm": 6.94,
+   "noise_jump_cm": 5.5,
+   "points_kept_median": 29.75
+  },
+  "U-head": {
+   "auc_all": 0.545,
+   "auc_own": 0.55,
+   "missed_z": {
+    "s01#1": -0.66,
+    "s02#2": 0.54,
+    "s02#6": 0.51,
+    "s03#8": 1.24,
+    "s04#1": 0.15,
+    "s04#5": 0.32
+   },
+   "windows": {
+    "stumble": 403,
+    "normal": 1182
+   },
+   "noise_sway_cm": 7.94,
+   "noise_jump_cm": 5.92,
+   "points_kept_median": 29.5
+  },
+  "U-head +3": {
+   "auc_all": 0.564,
+   "auc_own": 0.572,
+   "missed_z": {
+    "s01#1": -0.53,
+    "s02#2": 0.59,
+    "s02#6": 0.22,
+    "s03#8": 1.13,
+    "s04#1": 0.04,
+    "s04#5": 2.58
+   },
+   "windows": {
+    "stumble": 403,
+    "normal": 1182
+   },
+   "noise_sway_cm": 8.47,
+   "noise_jump_cm": 5.75,
+   "points_kept_median": 29.0
+  },
+  "U-torso": {
+   "auc_all": 0.459,
+   "auc_own": 0.453,
+   "missed_z": {
+    "s01#1": -0.32,
+    "s02#2": -0.41,
+    "s02#6": -0.15,
+    "s03#8": 0.42,
+    "s04#1": 0.67,
+    "s04#5": 0.97
+   },
+   "windows": {
+    "stumble": 403,
+    "normal": 1182
+   },
+   "noise_sway_cm": 17.33,
+   "noise_jump_cm": 12.14,
+   "points_kept_median": 2.0
+  },
+  "U-torso +3": {
+   "auc_all": 0.484,
+   "auc_own": 0.485,
+   "missed_z": {
+    "s01#1": -0.34,
+    "s02#2": 0.99,
+    "s02#6": -0.42,
+    "s03#8": 0.06,
+    "s04#1": 0.63,
+    "s04#5": 0.98
+   },
+   "windows": {
+    "stumble": 403,
+    "normal": 1182
+   },
+   "noise_sway_cm": 18.8,
+   "noise_jump_cm": 10.45,
+   "points_kept_median": 2.0
+  },
+  "U-gap": {
+   "auc_all": 0.548,
+   "auc_own": 0.551,
+   "missed_z": {
+    "s01#1": -0.65,
+    "s02#2": 1.12,
+    "s02#6": 0.35,
+    "s03#8": 1.26,
+    "s04#1": 0.56,
+    "s04#5": 0.81
+   },
+   "windows": {
+    "stumble": 403,
+    "normal": 1182
+   },
+   "noise_sway_cm": 7.95,
+   "noise_jump_cm": 5.94,
+   "points_kept_median": 32.25
+  },
+  "U-gap +3": {
+   "auc_all": 0.577,
+   "auc_own": 0.588,
+   "missed_z": {
+    "s01#1": -0.32,
+    "s02#2": 0.58,
+    "s02#6": 0.35,
+    "s03#8": 1.52,
+    "s04#1": -0.24,
+    "s04#5": 1.19
+   },
+   "windows": {
+    "stumble": 403,
+    "normal": 1182
+   },
+   "noise_sway_cm": 7.73,
+   "noise_jump_cm": 5.67,
+   "points_kept_median": 31.0
+  },
+  "U-snr": {
+   "auc_all": 0.622,
+   "auc_own": 0.64,
+   "missed_z": {
+    "s01#1": -0.21,
+    "s02#2": 0.95,
+    "s02#6": 0.14,
+    "s03#8": 1.8,
+    "s04#1": 0.52,
+    "s04#5": 1.32
+   },
+   "windows": {
+    "stumble": 403,
+    "normal": 1182
+   },
+   "noise_sway_cm": 6.7,
+   "noise_jump_cm": 5.82,
+   "points_kept_median": 16.0
+  },
+  "U-snr +3": {
+   "auc_all": 0.665,
+   "auc_own": 0.689,
+   "missed_z": {
+    "s01#1": 0.08,
+    "s02#2": 0.35,
+    "s02#6": 0.29,
+    "s03#8": 1.75,
+    "s04#1": 0.58,
+    "s04#5": 2.84
+   },
+   "windows": {
+    "stumble": 403,
+    "normal": 1182
+   },
+   "noise_sway_cm": 6.32,
+   "noise_jump_cm": 5.69,
+   "points_kept_median": 16.0
+  },
+  "U-hold (fixed+3+median3)": {
+   "auc_all": 0.673,
+   "auc_own": 0.697,
+   "missed_z": {
+    "s01#1": -0.48,
+    "s02#2": 1.82,
+    "s02#6": 0.2,
+    "s03#8": 1.89,
+    "s04#1": 0.94,
+    "s04#5": 4.74
+   },
+   "windows": {
+    "stumble": 403,
+    "normal": 1182
+   },
+   "noise_sway_cm": 5.34,
+   "noise_jump_cm": 3.81,
+   "points_kept_median": 29.75
+  }
+ },
+ "slow_band": {
+  "tracker": {
+   "turn_window_share": {
+    "normal": 0.974,
+    "stumble": 0.827
+   },
+   "median_net_turn_deg": {
+    "normal": 211.1,
+    "stumble": 153.0
+   },
+   "median_weave_deg": {
+    "normal": 35.9,
+    "stumble": 173.4
+   },
+   "rows": {
+    "step-band sway (1.5 s path), 5 s windows": {
+     "auc_all": 0.771,
+     "auc_own": 0.782,
+     "missed_z": {
+      "s01#1": 1.14,
+      "s02#2": 1.94,
+      "s02#6": 0.03,
+      "s03#8": 3.28,
+      "s04#1": -0.85,
+      "s04#5": 0.57
+     },
+     "windows": {
+      "stumble": 295,
+      "normal": 1074
+     }
+    },
+    "slow sway, all windows": {
+     "auc_all": 0.716,
+     "auc_own": 0.719,
+     "missed_z": {
+      "s01#1": 0.5,
+      "s02#2": 2.61,
+      "s02#6": 3.26,
+      "s03#8": 0.81,
+      "s04#1": -0.32,
+      "s04#5": 2.45
+     },
+     "windows": {
+      "stumble": 295,
+      "normal": 1074
+     }
+    },
+    "slow sway, turn windows left out": {
+     "auc_all": 0.589,
+     "auc_own": 0.424,
+     "missed_z": {
+      "s01#1": null,
+      "s02#2": NaN,
+      "s02#6": NaN,
+      "s03#8": null,
+      "s04#1": null,
+      "s04#5": 5.21
+     },
+     "windows": {
+      "stumble": 51,
+      "normal": 28
+     }
+    },
+    "weave (back-and-forth heading)": {
+     "auc_all": 0.919,
+     "auc_own": 0.866,
+     "missed_z": {
+      "s01#1": 2.52,
+      "s02#2": 9.29,
+      "s02#6": 6.57,
+      "s03#8": 45.55,
+      "s04#1": -0.73,
+      "s04#5": 0.32
+     },
+     "windows": {
+      "stumble": 295,
+      "normal": 1074
+     }
+    },
+    "net turn (for reference)": {
+     "auc_all": 0.252,
+     "auc_own": 0.239,
+     "missed_z": {
+      "s01#1": -1.38,
+      "s02#2": -2.13,
+      "s02#6": -2.63,
+      "s03#8": -1.54,
+      "s04#1": -0.04,
+      "s04#5": -0.18
+     },
+     "windows": {
+      "stumble": 295,
+      "normal": 1074
+     }
+    }
+   }
+  },
+  "U-hold (fixed+3+median3)": {
+   "turn_window_share": {
+    "normal": 0.985,
+    "stumble": 0.824
+   },
+   "median_net_turn_deg": {
+    "normal": 212.2,
+    "stumble": 152.4
+   },
+   "median_weave_deg": {
+    "normal": 76.9,
+    "stumble": 197.1
+   },
+   "rows": {
+    "step-band sway (1.5 s path), 5 s windows": {
+     "auc_all": 0.709,
+     "auc_own": 0.762,
+     "missed_z": {
+      "s01#1": -0.99,
+      "s02#2": 2.7,
+      "s02#6": 1.59,
+      "s03#8": 2.36,
+      "s04#1": 0.34,
+      "s04#5": 7.5
+     },
+     "windows": {
+      "stumble": 295,
+      "normal": 1074
+     }
+    },
+    "slow sway, all windows": {
+     "auc_all": 0.672,
+     "auc_own": 0.697,
+     "missed_z": {
+      "s01#1": 1.56,
+      "s02#2": 1.09,
+      "s02#6": 3.59,
+      "s03#8": -0.04,
+      "s04#1": 0.42,
+      "s04#5": 3.17
+     },
+     "windows": {
+      "stumble": 295,
+      "normal": 1074
+     }
+    },
+    "slow sway, turn windows left out": {
+     "auc_all": 0.442,
+     "auc_own": 0.859,
+     "missed_z": {
+      "s01#1": NaN,
+      "s02#2": NaN,
+      "s02#6": null,
+      "s03#8": null,
+      "s04#1": null,
+      "s04#5": NaN
+     },
+     "windows": {
+      "stumble": 52,
+      "normal": 16
+     }
+    },
+    "weave (back-and-forth heading)": {
+     "auc_all": 0.879,
+     "auc_own": 0.854,
+     "missed_z": {
+      "s01#1": 2.06,
+      "s02#2": 2.8,
+      "s02#6": 5.05,
+      "s03#8": 7.56,
+      "s04#1": -1.31,
+      "s04#5": 3.58
+     },
+     "windows": {
+      "stumble": 295,
+      "normal": 1074
+     }
+    },
+    "net turn (for reference)": {
+     "auc_all": 0.226,
+     "auc_own": 0.204,
+     "missed_z": {
+      "s01#1": -1.43,
+      "s02#2": -1.99,
+      "s02#6": -2.05,
+      "s03#8": -2.57,
+      "s04#1": 0.79,
+      "s04#5": -0.07
+     },
+     "windows": {
+      "stumble": 295,
+      "normal": 1074
+     }
+    }
+   }
+  }
+ },
+ "best_upper": "U-hold (fixed+3+median3)"
+}

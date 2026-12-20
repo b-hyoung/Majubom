@@ -1,0 +1,217 @@
+{
+ "upright_cut_m": 0.785,
+ "people": {
+  "lee": {
+   "walk_height_m": 1.0,
+   "low_point_m": {
+    "walk_normal": 0.63,
+    "sit_chair": 0.63,
+    "crouch": 0.62,
+    "stop_stand": 0.69
+   },
+   "first_alarms": [
+    {
+     "trial": "153708#9",
+     "kind": "sit_chair",
+     "t": 24.5,
+     "cue": "의자앉기",
+     "score": 0.59,
+     "z": 0.83,
+     "speed_ratio": 0.77,
+     "speed_cv_ratio": 2.54,
+     "sway_ratio": 1.39,
+     "freeze": 0.11,
+     "straightness": 0.15
+    }
+   ]
+  },
+  "kim": {
+   "walk_height_m": 0.91,
+   "low_point_m": {
+    "walk_normal": 0.71,
+    "sit_chair": 0.6,
+    "crouch": 0.42,
+    "stop_stand": 0.67
+   },
+   "first_alarms": []
+  },
+  "vic": {
+   "walk_height_m": 0.88,
+   "low_point_m": {
+    "walk_normal": 0.42,
+    "sit_chair": 0.39,
+    "crouch": 0.56,
+    "stop_stand": 0.31
+   },
+   "first_alarms": [
+    {
+     "trial": "204837#6",
+     "kind": "crouch",
+     "t": 18.0,
+     "cue": "걷기",
+     "score": 0.57,
+     "z": 1.43,
+     "speed_ratio": 1.45,
+     "speed_cv_ratio": 1.35,
+     "sway_ratio": 2.93,
+     "freeze": 0.02,
+     "straightness": 0.62
+    },
+    {
+     "trial": "204837#8",
+     "kind": "stop_stand",
+     "t": 25.5,
+     "cue": "멈춰서기",
+     "score": 0.51,
+     "z": 1.22,
+     "speed_ratio": 0.17,
+     "speed_cv_ratio": 6.84,
+     "sway_ratio": 0.14,
+     "freeze": 0.77,
+     "straightness": 0.52
+    },
+    {
+     "trial": "205719#7",
+     "kind": "sit_chair",
+     "t": 25.0,
+     "cue": "의자앉기",
+     "score": 0.51,
+     "z": 0.96,
+     "speed_ratio": 0.24,
+     "speed_cv_ratio": 1.93,
+     "sway_ratio": 1.46,
+     "freeze": 0.27,
+     "straightness": 0.04
+    },
+    {
+     "trial": "210533#5",
+     "kind": "sit_chair",
+     "t": 23.5,
+     "cue": "의자앉기",
+     "score": 0.5,
+     "z": 0.91,
+     "speed_ratio": 0.59,
+     "speed_cv_ratio": 1.76,
+     "sway_ratio": 1.32,
+     "freeze": 0.02,
+     "straightness": 0.36
+    },
+    {
+     "trial": "210533#7",
+     "kind": "stop_stand",
+     "t": 28.5,
+     "cue": "걷기",
+     "score": 0.56,
+     "z": 1.15,
+     "speed_ratio": 0.02,
+     "speed_cv_ratio": 3.83,
+     "sway_ratio": 0.04,
+     "freeze": 1.0,
+     "straightness": 0.64
+    }
+   ]
+  },
+  "park": {
+   "walk_height_m": 1.18,
+   "low_point_m": {
+    "walk_normal": 0.81,
+    "sit_chair": 0.53,
+    "crouch": 0.69,
+    "stop_stand": 0.85
+   },
+   "first_alarms": [
+    {
+     "trial": "211440#4",
+     "kind": "sit_chair",
+     "t": 24.5,
+     "cue": "의자앉기",
+     "score": 0.56,
+     "z": 1.21,
+     "speed_ratio": 0.71,
+     "speed_cv_ratio": 2.19,
+     "sway_ratio": 1.29,
+     "freeze": 0.04,
+     "straightness": 0.51
+    },
+    {
+     "trial": "211440#6",
+     "kind": "crouch",
+     "t": 22.5,
+     "cue": "쪼그리기",
+     "score": 0.55,
+     "z": 1.09,
+     "speed_ratio": 0.76,
+     "speed_cv_ratio": 2.4,
+     "sway_ratio": 1.39,
+     "freeze": 0.07,
+     "straightness": 0.32
+    },
+    {
+     "trial": "211440#8",
+     "kind": "stop_stand",
+     "t": 25.5,
+     "cue": "멈춰서기",
+     "score": 0.53,
+     "z": 1.35,
+     "speed_ratio": 0.03,
+     "speed_cv_ratio": 7.09,
+     "sway_ratio": 0.0,
+     "freeze": 1.0,
+     "straightness": 1.0
+    },
+    {
+     "trial": "212447#4",
+     "kind": "crouch",
+     "t": 26.0,
+     "cue": "일어서기",
+     "score": 0.64,
+     "z": 1.08,
+     "speed_ratio": 0.05,
+     "speed_cv_ratio": 6.37,
+     "sway_ratio": 0.14,
+     "freeze": 0.93,
+     "straightness": 0.54
+    },
+    {
+     "trial": "213554#2",
+     "kind": "crouch",
+     "t": 26.5,
+     "cue": "일어서기",
+     "score": 0.64,
+     "z": 0.82,
+     "speed_ratio": 0.17,
+     "speed_cv_ratio": 2.98,
+     "sway_ratio": 0.46,
+     "freeze": 0.66,
+     "straightness": 0.14
+    },
+    {
+     "trial": "213554#3",
+     "kind": "walk_normal",
+     "t": 13.0,
+     "cue": "걷기",
+     "score": 0.52,
+     "z": 1.39,
+     "speed_ratio": 0.85,
+     "speed_cv_ratio": 1.87,
+     "sway_ratio": 1.89,
+     "freeze": 0.09,
+     "straightness": 0.72
+    },
+    {
+     "trial": "213554#7",
+     "kind": "stop_stand",
+     "t": 13.5,
+     "cue": "걷기",
+     "score": 0.63,
+     "z": 1.41,
+     "speed_ratio": 0.85,
+     "speed_cv_ratio": 2.3,
+     "sway_ratio": 1.96,
+     "freeze": 0.11,
+     "straightness": 0.76
+    }
+   ]
+  }
+ }
+}

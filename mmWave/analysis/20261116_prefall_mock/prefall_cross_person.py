@@ -30,7 +30,7 @@ SES = E.SES
 
 def scenario_sessions():
     out = {}
-    for path in sorted(glob.glob(os.path.join(SES, "TEST_20261116_*", "marks.json"))):
+    for path in sorted(glob.glob(os.path.join(SES, "TEST_*", "marks.json"))):
         m = json.load(open(path, encoding="utf-8-sig"))
         if m.get("kind") == "prefall_scenario":
             out.setdefault(m["participant"], []).append(m["mmwave_session"])

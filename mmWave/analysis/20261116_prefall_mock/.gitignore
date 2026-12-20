@@ -33,3 +33,11 @@ path_cache_*.pkl
 v3path.log
 sweep.log
 mock_value.log
+no_stride.log
+people4.log
+*_4p.pkl
+aug.log
+aug_cache_*.pkl
+raw_frames_cache.pkl
+raw_points_cache.pkl
+*.log

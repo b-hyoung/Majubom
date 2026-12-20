@@ -1,0 +1,346 @@
+{
+ "diag": {
+  "XGBoost": {
+   "fit_auc_mock": 0.827,
+   "fit_auc_real": 0.869,
+   "left_out_auc": 0.766,
+   "median_prob_fall": 0.187,
+   "median_prob_other": 0.061,
+   "p95_prob_other": 0.324,
+   "share_fall_above_p95_other": 0.298,
+   "perm_importance": {
+    "d_speed_3s": 0.077,
+    "weave": 0.0674,
+    "speed_cv_ratio": 0.0351,
+    "straightness": 0.0106,
+    "d_freeze_3s": 0.0106,
+    "speed_ratio": 0.0101,
+    "d_speed_cv_3s": 0.0095,
+    "freeze_diff": 0.0091,
+    "d_speed_1.5s": 0.0065,
+    "d_freeze_1.5s": 0.006,
+    "d_speed_cv_1.5s": 0.0033,
+    "d_sway_3s": 0.0024,
+    "stride_cv_ratio": 0.0016,
+    "d_sway_1.5s": 0.0003,
+    "sway_ratio": 0.0002,
+    "speed": 0.0002
+   },
+   "n_fall": 1296,
+   "n_other": 6704
+  },
+  "LightGBM": {
+   "fit_auc_mock": 0.852,
+   "fit_auc_real": 0.983,
+   "left_out_auc": 0.773,
+   "median_prob_fall": 0.178,
+   "median_prob_other": 0.047,
+   "p95_prob_other": 0.355,
+   "share_fall_above_p95_other": 0.29,
+   "perm_importance": {
+    "d_speed_3s": 0.092,
+    "weave": 0.0718,
+    "speed_cv_ratio": 0.0172,
+    "d_freeze_3s": 0.0138,
+    "straightness": 0.0136,
+    "speed_ratio": 0.0092,
+    "d_speed_cv_3s": 0.0088,
+    "d_speed_1.5s": 0.0082,
+    "d_speed_cv_1.5s": 0.0073,
+    "d_freeze_1.5s": 0.0066,
+    "freeze_diff": 0.0055,
+    "d_sway_3s": 0.003,
+    "sway_ratio": 0.0024,
+    "stride_cv_ratio": 0.0015,
+    "d_sway_1.5s": 0.0015,
+    "speed": -0.0023
+   },
+   "n_fall": 1296,
+   "n_other": 6704
+  },
+  "CatBoost": {
+   "fit_auc_mock": 0.834,
+   "fit_auc_real": 0.907,
+   "left_out_auc": 0.77,
+   "median_prob_fall": 0.172,
+   "median_prob_other": 0.061,
+   "p95_prob_other": 0.327,
+   "share_fall_above_p95_other": 0.293,
+   "perm_importance": {
+    "d_speed_3s": 0.0835,
+    "weave": 0.0443,
+    "d_speed_cv_3s": 0.0331,
+    "speed_cv_ratio": 0.0328,
+    "freeze_diff": 0.0224,
+    "d_freeze_3s": 0.0113,
+    "straightness": 0.0104,
+    "d_speed_cv_1.5s": 0.007,
+    "d_freeze_1.5s": 0.0043,
+    "d_sway_3s": 0.0037,
+    "d_speed_1.5s": 0.003,
+    "stride_cv_ratio": 0.0028,
+    "speed_ratio": 0.0012,
+    "d_sway_1.5s": 0.0003,
+    "sway_ratio": -0.0005,
+    "speed": -0.0015
+   },
+   "n_fall": 1296,
+   "n_other": 6704
+  },
+  "Random forest": {
+   "fit_auc_mock": 0.941,
+   "fit_auc_real": 0.972,
+   "left_out_auc": 0.757,
+   "median_prob_fall": 0.227,
+   "median_prob_other": 0.086,
+   "p95_prob_other": 0.342,
+   "share_fall_above_p95_other": 0.291,
+   "perm_importance": {
+    "d_speed_3s": 0.0771,
+    "speed_cv_ratio": 0.0349,
+    "weave": 0.0341,
+    "freeze_diff": 0.0168,
+    "d_freeze_3s": 0.0156,
+    "d_speed_1.5s": 0.0143,
+    "d_freeze_1.5s": 0.0141,
+    "d_speed_cv_3s": 0.0085,
+    "speed_ratio": 0.0062,
+    "straightness": 0.0061,
+    "d_sway_3s": 0.0046,
+    "stride_cv_ratio": 0.0045,
+    "speed": 0.0025,
+    "d_speed_cv_1.5s": 0.0025,
+    "sway_ratio": 0.0011,
+    "d_sway_1.5s": 0.0007
+   },
+   "n_fall": 1296,
+   "n_other": 6704
+  },
+  "Logistic": {
+   "fit_auc_mock": 0.666,
+   "fit_auc_real": 0.745,
+   "left_out_auc": 0.737,
+   "median_prob_fall": 0.152,
+   "median_prob_other": 0.065,
+   "p95_prob_other": 0.328,
+   "share_fall_above_p95_other": 0.201,
+   "perm_importance": {
+    "freeze_diff": 0.094,
+    "weave": 0.0811,
+    "d_speed_3s": 0.0397,
+    "d_freeze_3s": 0.0377,
+    "speed_cv_ratio": 0.031,
+    "d_speed_cv_3s": 0.0163,
+    "stride_cv_ratio": 0.0151,
+    "d_freeze_1.5s": 0.0132,
+    "speed": 0.0044,
+    "speed_ratio": 0.0036,
+    "d_sway_3s": 0.0032,
+    "d_speed_cv_1.5s": 0.0012,
+    "straightness": 0.0009,
+    "d_sway_1.5s": -0.0,
+    "sway_ratio": -0.0001,
+    "d_speed_1.5s": -0.0012
+   },
+   "n_fall": 1296,
+   "n_other": 6704
+  },
+  "XGBoost depth 6": {
+   "fit_auc_mock": 0.847,
+   "fit_auc_real": 0.963,
+   "left_out_auc": 0.772,
+   "median_prob_fall": 0.172,
+   "median_prob_other": 0.053,
+   "p95_prob_other": 0.343,
+   "share_fall_above_p95_other": 0.297,
+   "perm_importance": {
+    "d_speed_3s": 0.0935,
+    "weave": 0.0711,
+    "speed_cv_ratio": 0.025,
+    "speed_ratio": 0.0128,
+    "d_speed_cv_3s": 0.012,
+    "straightness": 0.0107,
+    "freeze_diff": 0.0091,
+    "d_freeze_3s": 0.0085,
+    "d_speed_cv_1.5s": 0.0077,
+    "d_freeze_1.5s": 0.0058,
+    "d_sway_3s": 0.0058,
+    "d_speed_1.5s": 0.0046,
+    "d_sway_1.5s": 0.0028,
+    "stride_cv_ratio": 0.0013,
+    "sway_ratio": 0.001,
+    "speed": -0.0006
+   },
+   "n_fall": 1296,
+   "n_other": 6704
+  },
+  "XGBoost leaf-wise 31": {
+   "fit_auc_mock": 0.85,
+   "fit_auc_real": 0.984,
+   "left_out_auc": 0.773,
+   "median_prob_fall": 0.167,
+   "median_prob_other": 0.047,
+   "p95_prob_other": 0.341,
+   "share_fall_above_p95_other": 0.294,
+   "perm_importance": {
+    "d_speed_3s": 0.0899,
+    "weave": 0.0778,
+    "speed_cv_ratio": 0.0205,
+    "straightness": 0.0146,
+    "speed_ratio": 0.01,
+    "d_speed_cv_3s": 0.009,
+    "d_freeze_3s": 0.0074,
+    "d_speed_cv_1.5s": 0.0066,
+    "d_freeze_1.5s": 0.0061,
+    "freeze_diff": 0.005,
+    "d_speed_1.5s": 0.0038,
+    "d_sway_3s": 0.0036,
+    "stride_cv_ratio": 0.002,
+    "d_sway_1.5s": 0.001,
+    "sway_ratio": 0.0001,
+    "speed": 0.0001
+   },
+   "n_fall": 1296,
+   "n_other": 6704
+  },
+  "LightGBM depth 4": {
+   "fit_auc_mock": 0.829,
+   "fit_auc_real": 0.88,
+   "left_out_auc": 0.765,
+   "median_prob_fall": 0.186,
+   "median_prob_other": 0.062,
+   "p95_prob_other": 0.336,
+   "share_fall_above_p95_other": 0.289,
+   "perm_importance": {
+    "d_speed_3s": 0.0804,
+    "weave": 0.063,
+    "speed_cv_ratio": 0.0328,
+    "d_speed_cv_3s": 0.0128,
+    "straightness": 0.0108,
+    "freeze_diff": 0.0089,
+    "d_freeze_3s": 0.0075,
+    "speed_ratio": 0.0064,
+    "d_speed_1.5s": 0.0059,
+    "d_sway_3s": 0.0033,
+    "stride_cv_ratio": 0.0023,
+    "d_freeze_1.5s": 0.0016,
+    "d_speed_cv_1.5s": 0.0014,
+    "d_sway_1.5s": -0.0004,
+    "speed": -0.0014,
+    "sway_ratio": -0.0016
+   },
+   "n_fall": 1296,
+   "n_other": 6704
+  }
+ },
+ "capacity": {
+  "XGBoost depth 6 | seed 0": {
+   "to drop": [
+    23,
+    28,
+    38
+   ],
+   "before mat": [
+    20,
+    24,
+    32
+   ]
+  },
+  "XGBoost leaf-wise 31 | seed 0": {
+   "to drop": [
+    29,
+    37,
+    45
+   ],
+   "before mat": [
+    27,
+    32,
+    40
+   ]
+  },
+  "LightGBM depth 4 | seed 0": {
+   "to drop": [
+    22,
+    25,
+    42
+   ],
+   "before mat": [
+    14,
+    15,
+    35
+   ]
+  },
+  "XGBoost depth 6 | seed 1": {
+   "to drop": [
+    38,
+    38,
+    43
+   ],
+   "before mat": [
+    31,
+    31,
+    37
+   ]
+  },
+  "XGBoost leaf-wise 31 | seed 1": {
+   "to drop": [
+    38,
+    39,
+    40
+   ],
+   "before mat": [
+    31,
+    33,
+    34
+   ]
+  },
+  "LightGBM depth 4 | seed 1": {
+   "to drop": [
+    31,
+    36,
+    45
+   ],
+   "before mat": [
+    21,
+    27,
+    38
+   ]
+  },
+  "XGBoost depth 6 | seed 2": {
+   "to drop": [
+    30,
+    35,
+    38
+   ],
+   "before mat": [
+    24,
+    28,
+    32
+   ]
+  },
+  "XGBoost leaf-wise 31 | seed 2": {
+   "to drop": [
+    31,
+    34,
+    41
+   ],
+   "before mat": [
+    26,
+    28,
+    36
+   ]
+  },
+  "LightGBM depth 4 | seed 2": {
+   "to drop": [
+    31,
+    36,
+    41
+   ],
+   "before mat": [
+    21,
+    26,
+    35
+   ]
+  }
+ }
+}

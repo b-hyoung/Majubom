@@ -11,13 +11,18 @@
 #   powershell -NoProfile -ExecutionPolicy Bypass -File tools\Record-CamMmw.ps1 -Gait -Participant lee -HoldSeconds 120
 # Run:
 #   powershell -NoProfile -ExecutionPolicy Bypass -File tools\Record-FallScenario.ps1 -Participant lee -Round 1
+# 2026-11-17 (vic): dizzy_collapse is no longer used for training, so -SkipDizzy drops it (8 trials, about 6 minutes).
+# -DryRun prints the plan and exits without recording.
+#   powershell -NoProfile -ExecutionPolicy Bypass -File tools\Record-FallScenario.ps1 -Participant vic -Round 1 -SkipDizzy
 param(
     [Parameter(Mandatory = $true)][string]$Participant,
     [ValidateRange(1, 5)][int]$Round = 1,
     [int]$LeadSeconds = 15,
     [int]$TailSeconds = 5,
     [string]$ViewerDir = (Join-Path $env:USERPROFILE 'Downloads\mmw_viewer'),
-    [string]$Viewer = 'http://localhost:8765'
+    [string]$Viewer = 'http://localhost:8765',
+    [switch]$SkipDizzy,
+    [switch]$DryRun
 )
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Speech
@@ -58,6 +63,7 @@ $orders = @{
 $orders[4] = [object[]]($orders[1].Clone()); [array]::Reverse($orders[4])
 $orders[5] = [object[]]($orders[2].Clone()); [array]::Reverse($orders[5])
 $trials = $orders[$Round]
+if ($SkipDizzy) { $trials = [object[]]($trials | Where-Object { $_ -ne 'dizzy_collapse' }) }
 
 function Say($t) { $voice.Speak($t) }
 function Stamp { (Get-Date).ToString('HH:mm:ss.fff') }
@@ -69,6 +75,7 @@ function Post($path, $body) {
 $total = $LeadSeconds + $TailSeconds
 foreach ($k in $trials) { foreach ($s in $trialSteps[$k]) { $total += $step[$s][1] } }
 Write-Host ("participant {0}, round {1}: {2}  (about {3:N1} min)" -f $Participant, $Round, ($trials -join ', '), ($total / 60))
+if ($DryRun) { Write-Host "dry run: nothing recorded"; return }
 
 $marks = @()
 $started = Post '/api/record/start' @{ session = 'TEST'; activity = "pre-fall scenarios round ${Round}: $($trials -join ', ')"; participant = $Participant; note = "Record-FallScenario.ps1 round $Round" }

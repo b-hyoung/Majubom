@@ -1,0 +1,324 @@
+{
+ "pi": {
+  "lee": {
+   "0.45": {
+    "caught": 11,
+    "falls": 11,
+    "ctrl_alarm": 1,
+    "controls": 12,
+    "mean_lead": 5.48
+   },
+   "0.5": {
+    "caught": 11,
+    "falls": 11,
+    "ctrl_alarm": 1,
+    "controls": 12,
+    "mean_lead": 4.66
+   },
+   "0.55": {
+    "caught": 11,
+    "falls": 11,
+    "ctrl_alarm": 1,
+    "controls": 12,
+    "mean_lead": 3.61
+   }
+  },
+  "kim": {
+   "0.45": {
+    "caught": 11,
+    "falls": 12,
+    "ctrl_alarm": 1,
+    "controls": 12,
+    "mean_lead": 2.66
+   },
+   "0.5": {
+    "caught": 11,
+    "falls": 12,
+    "ctrl_alarm": 0,
+    "controls": 12,
+    "mean_lead": 2.43
+   },
+   "0.55": {
+    "caught": 11,
+    "falls": 12,
+    "ctrl_alarm": 0,
+    "controls": 12,
+    "mean_lead": 2.25
+   }
+  },
+  "vic": {
+   "0.45": {
+    "caught": 9,
+    "falls": 11,
+    "ctrl_alarm": 7,
+    "controls": 12,
+    "mean_lead": 6.39
+   },
+   "0.5": {
+    "caught": 9,
+    "falls": 11,
+    "ctrl_alarm": 5,
+    "controls": 12,
+    "mean_lead": 6.27
+   },
+   "0.55": {
+    "caught": 5,
+    "falls": 11,
+    "ctrl_alarm": 2,
+    "controls": 12,
+    "mean_lead": 6.01
+   }
+  },
+  "park": {
+   "0.45": {
+    "caught": 5,
+    "falls": 9,
+    "ctrl_alarm": 8,
+    "controls": 12,
+    "mean_lead": 4.34
+   },
+   "0.5": {
+    "caught": 4,
+    "falls": 9,
+    "ctrl_alarm": 7,
+    "controls": 12,
+    "mean_lead": 4.89
+   },
+   "0.55": {
+    "caught": 3,
+    "falls": 9,
+    "ctrl_alarm": 5,
+    "controls": 12,
+    "mean_lead": 6.1
+   }
+  }
+ },
+ "own_height": {
+  "lee": {
+   "0.45": {
+    "caught": 11,
+    "falls": 11,
+    "ctrl_alarm": 1,
+    "controls": 12,
+    "mean_lead": 5.48
+   },
+   "0.5": {
+    "caught": 11,
+    "falls": 11,
+    "ctrl_alarm": 1,
+    "controls": 12,
+    "mean_lead": 4.61
+   },
+   "0.55": {
+    "caught": 11,
+    "falls": 11,
+    "ctrl_alarm": 1,
+    "controls": 12,
+    "mean_lead": 3.57
+   },
+   "own_walking": {
+    "speed": 0.837,
+    "sway": 0.03,
+    "height": 1.04
+   }
+  },
+  "kim": {
+   "0.45": {
+    "caught": 11,
+    "falls": 12,
+    "ctrl_alarm": 2,
+    "controls": 12,
+    "mean_lead": 2.7
+   },
+   "0.5": {
+    "caught": 11,
+    "falls": 12,
+    "ctrl_alarm": 1,
+    "controls": 12,
+    "mean_lead": 2.47
+   },
+   "0.55": {
+    "caught": 11,
+    "falls": 12,
+    "ctrl_alarm": 1,
+    "controls": 12,
+    "mean_lead": 2.29
+   },
+   "own_walking": {
+    "speed": 1.04,
+    "sway": 0.029,
+    "height": 0.93
+   }
+  },
+  "vic": {
+   "0.45": {
+    "caught": 9,
+    "falls": 11,
+    "ctrl_alarm": 7,
+    "controls": 12,
+    "mean_lead": 6.44
+   },
+   "0.5": {
+    "caught": 9,
+    "falls": 11,
+    "ctrl_alarm": 5,
+    "controls": 12,
+    "mean_lead": 6.33
+   },
+   "0.55": {
+    "caught": 5,
+    "falls": 11,
+    "ctrl_alarm": 3,
+    "controls": 12,
+    "mean_lead": 6.11
+   },
+   "own_walking": {
+    "speed": 0.758,
+    "sway": 0.026,
+    "height": 0.92
+   }
+  },
+  "park": {
+   "0.45": {
+    "caught": 5,
+    "falls": 9,
+    "ctrl_alarm": 7,
+    "controls": 12,
+    "mean_lead": 4.34
+   },
+   "0.5": {
+    "caught": 4,
+    "falls": 9,
+    "ctrl_alarm": 6,
+    "controls": 12,
+    "mean_lead": 4.89
+   },
+   "0.55": {
+    "caught": 3,
+    "falls": 9,
+    "ctrl_alarm": 3,
+    "controls": 12,
+    "mean_lead": 6.1
+   },
+   "own_walking": {
+    "speed": 0.815,
+    "sway": 0.033,
+    "height": 1.27
+   }
+  }
+ },
+ "own_all": {
+  "lee": {
+   "0.45": {
+    "caught": 10,
+    "falls": 11,
+    "ctrl_alarm": 2,
+    "controls": 12,
+    "mean_lead": 5.27
+   },
+   "0.5": {
+    "caught": 10,
+    "falls": 11,
+    "ctrl_alarm": 2,
+    "controls": 12,
+    "mean_lead": 3.87
+   },
+   "0.55": {
+    "caught": 10,
+    "falls": 11,
+    "ctrl_alarm": 2,
+    "controls": 12,
+    "mean_lead": 3.47
+   },
+   "own_walking": {
+    "speed": 0.837,
+    "sway": 0.03,
+    "height": 1.04
+   }
+  },
+  "kim": {
+   "0.45": {
+    "caught": 11,
+    "falls": 12,
+    "ctrl_alarm": 4,
+    "controls": 12,
+    "mean_lead": 2.47
+   },
+   "0.5": {
+    "caught": 10,
+    "falls": 12,
+    "ctrl_alarm": 3,
+    "controls": 12,
+    "mean_lead": 2.12
+   },
+   "0.55": {
+    "caught": 9,
+    "falls": 12,
+    "ctrl_alarm": 3,
+    "controls": 12,
+    "mean_lead": 1.72
+   },
+   "own_walking": {
+    "speed": 1.04,
+    "sway": 0.029,
+    "height": 0.93
+   }
+  },
+  "vic": {
+   "0.45": {
+    "caught": 9,
+    "falls": 11,
+    "ctrl_alarm": 5,
+    "controls": 12,
+    "mean_lead": 6.59
+   },
+   "0.5": {
+    "caught": 6,
+    "falls": 11,
+    "ctrl_alarm": 2,
+    "controls": 12,
+    "mean_lead": 4.78
+   },
+   "0.55": {
+    "caught": 4,
+    "falls": 11,
+    "ctrl_alarm": 1,
+    "controls": 12,
+    "mean_lead": 6.21
+   },
+   "own_walking": {
+    "speed": 0.758,
+    "sway": 0.026,
+    "height": 0.92
+   }
+  },
+  "park": {
+   "0.45": {
+    "caught": 5,
+    "falls": 9,
+    "ctrl_alarm": 6,
+    "controls": 12,
+    "mean_lead": 7.64
+   },
+   "0.5": {
+    "caught": 5,
+    "falls": 9,
+    "ctrl_alarm": 4,
+    "controls": 12,
+    "mean_lead": 4.64
+   },
+   "0.55": {
+    "caught": 2,
+    "falls": 9,
+    "ctrl_alarm": 4,
+    "controls": 12,
+    "mean_lead": 2.93
+   },
+   "own_walking": {
+    "speed": 0.815,
+    "sway": 0.033,
+    "height": 1.27
+   }
+  }
+ }
+}

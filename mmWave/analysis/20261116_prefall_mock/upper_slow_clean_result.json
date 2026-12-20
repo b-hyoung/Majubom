@@ -1,0 +1,350 @@
+{
+ "tracker": {
+  "step_sway": {
+   "auc": {
+    "stumble_only vs normal": [
+     0.693,
+     292,
+     1114
+    ],
+    "to_mat vs normal": [
+     0.715,
+     20,
+     1114
+    ],
+    "to_chair vs normal": [
+     0.416,
+     80,
+     1114
+    ],
+    "stumble_only vs to_mat": [
+     0.535,
+     292,
+     20
+    ],
+    "stumble_only vs to_chair": [
+     0.738,
+     292,
+     80
+    ]
+   },
+   "median": {
+    "normal": 4.7,
+    "stumble_only": 6.1,
+    "to_mat": 6.0,
+    "to_chair": 4.1
+   },
+   "missed_z": {
+    "s01#1": 0.78,
+    "s02#2": 2.33,
+    "s02#6": 0.21,
+    "s03#8": 3.16,
+    "s04#1": -0.04,
+    "s04#5": -0.82
+   }
+  },
+  "slow_sway": {
+   "auc": {
+    "stumble_only vs normal": [
+     0.688,
+     184,
+     942
+    ],
+    "to_mat vs normal": [
+     0.18,
+     1,
+     942
+    ],
+    "to_chair vs normal": [
+     0.65,
+     16,
+     942
+    ],
+    "stumble_only vs to_mat": [
+     0.864,
+     184,
+     1
+    ],
+    "stumble_only vs to_chair": [
+     0.517,
+     184,
+     16
+    ]
+   },
+   "median": {
+    "normal": 17.2,
+    "stumble_only": 23.2,
+    "to_mat": 12.6,
+    "to_chair": 21.9
+   },
+   "missed_z": {
+    "s01#1": -3.59,
+    "s02#2": 3.09,
+    "s02#6": 2.78,
+    "s03#8": 0.07,
+    "s04#1": 0.17,
+    "s04#5": 2.65
+   }
+  },
+  "weave": {
+   "auc": {
+    "stumble_only vs normal": [
+     0.926,
+     184,
+     942
+    ],
+    "to_mat vs normal": [
+     0.927,
+     1,
+     942
+    ],
+    "to_chair vs normal": [
+     0.586,
+     16,
+     942
+    ],
+    "stumble_only vs to_mat": [
+     0.745,
+     184,
+     1
+    ],
+    "stumble_only vs to_chair": [
+     0.812,
+     184,
+     16
+    ]
+   },
+   "median": {
+    "normal": 35.9,
+    "stumble_only": 175.7,
+    "to_mat": 125.0,
+    "to_chair": 40.0
+   },
+   "missed_z": {
+    "s01#1": 2.33,
+    "s02#2": 8.25,
+    "s02#6": 7.29,
+    "s03#8": 45.99,
+    "s04#1": -0.64,
+    "s04#5": -0.85
+   }
+  },
+  "net_turn": {
+   "auc": {
+    "stumble_only vs normal": [
+     0.219,
+     184,
+     942
+    ],
+    "to_mat vs normal": [
+     0.069,
+     1,
+     942
+    ],
+    "to_chair vs normal": [
+     0.539,
+     16,
+     942
+    ],
+    "stumble_only vs to_mat": [
+     0.598,
+     184,
+     1
+    ],
+    "stumble_only vs to_chair": [
+     0.246,
+     184,
+     16
+    ]
+   },
+   "median": {
+    "normal": 209.1,
+    "stumble_only": 143.6,
+    "to_mat": 114.2,
+    "to_chair": 245.2
+   },
+   "missed_z": {
+    "s01#1": -1.06,
+    "s02#2": -2.13,
+    "s02#6": -4.61,
+    "s03#8": -2.58,
+    "s04#1": -0.19,
+    "s04#5": 0.34
+   }
+  }
+ },
+ "U-hold": {
+  "step_sway": {
+   "auc": {
+    "stumble_only vs normal": [
+     0.659,
+     292,
+     1114
+    ],
+    "to_mat vs normal": [
+     0.675,
+     20,
+     1114
+    ],
+    "to_chair vs normal": [
+     0.528,
+     80,
+     1114
+    ],
+    "stumble_only vs to_mat": [
+     0.516,
+     292,
+     20
+    ],
+    "stumble_only vs to_chair": [
+     0.641,
+     292,
+     80
+    ]
+   },
+   "median": {
+    "normal": 4.5,
+    "stumble_only": 5.6,
+    "to_mat": 5.5,
+    "to_chair": 4.8
+   },
+   "missed_z": {
+    "s01#1": -0.86,
+    "s02#2": 2.25,
+    "s02#6": 1.45,
+    "s03#8": 2.71,
+    "s04#1": 0.82,
+    "s04#5": -0.08
+   }
+  },
+  "slow_sway": {
+   "auc": {
+    "stumble_only vs normal": [
+     0.662,
+     184,
+     942
+    ],
+    "to_mat vs normal": [
+     0.071,
+     1,
+     942
+    ],
+    "to_chair vs normal": [
+     0.576,
+     16,
+     942
+    ],
+    "stumble_only vs to_mat": [
+     0.918,
+     184,
+     1
+    ],
+    "stumble_only vs to_chair": [
+     0.522,
+     184,
+     16
+    ]
+   },
+   "median": {
+    "normal": 12.9,
+    "stumble_only": 15.6,
+    "to_mat": 8.3,
+    "to_chair": 14.5
+   },
+   "missed_z": {
+    "s01#1": -2.37,
+    "s02#2": 3.76,
+    "s02#6": 3.72,
+    "s03#8": -0.44,
+    "s04#1": 0.48,
+    "s04#5": 4.42
+   }
+  },
+  "weave": {
+   "auc": {
+    "stumble_only vs normal": [
+     0.874,
+     184,
+     942
+    ],
+    "to_mat vs normal": [
+     0.843,
+     1,
+     942
+    ],
+    "to_chair vs normal": [
+     0.81,
+     16,
+     942
+    ],
+    "stumble_only vs to_mat": [
+     0.658,
+     184,
+     1
+    ],
+    "stumble_only vs to_chair": [
+     0.566,
+     184,
+     16
+    ]
+   },
+   "median": {
+    "normal": 78.1,
+    "stumble_only": 188.5,
+    "to_mat": 162.6,
+    "to_chair": 197.9
+   },
+   "missed_z": {
+    "s01#1": 1.67,
+    "s02#2": 3.35,
+    "s02#6": 4.95,
+    "s03#8": 7.67,
+    "s04#1": -1.48,
+    "s04#5": -0.64
+   }
+  },
+  "net_turn": {
+   "auc": {
+    "stumble_only vs normal": [
+     0.231,
+     184,
+     942
+    ],
+    "to_mat vs normal": [
+     0.16,
+     1,
+     942
+    ],
+    "to_chair vs normal": [
+     0.343,
+     16,
+     942
+    ],
+    "stumble_only vs to_mat": [
+     0.467,
+     184,
+     1
+    ],
+    "stumble_only vs to_chair": [
+     0.468,
+     184,
+     16
+    ]
+   },
+   "median": {
+    "normal": 210.5,
+    "stumble_only": 150.6,
+    "to_mat": 155.1,
+    "to_chair": 136.8
+   },
+   "missed_z": {
+    "s01#1": -1.0,
+    "s02#2": -2.1,
+    "s02#6": -2.46,
+    "s03#8": -1.61,
+    "s04#1": 0.13,
+    "s04#5": 0.7
+   }
+  }
+ }
+}

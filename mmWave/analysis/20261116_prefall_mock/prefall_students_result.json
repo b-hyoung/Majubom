@@ -1,0 +1,5723 @@
+{
+ "people": {
+  "lee": [
+   "TEST_20261116_152746",
+   "TEST_20261116_153708",
+   "TEST_20261116_154621"
+  ],
+  "kim": [
+   "TEST_20261116_161406",
+   "TEST_20261116_163825",
+   "TEST_20261116_170337"
+  ],
+  "vic": [
+   "TEST_20261117_204837",
+   "TEST_20261117_205719",
+   "TEST_20261117_210533"
+  ],
+  "park": [
+   "TEST_20261117_211440",
+   "TEST_20261117_212447",
+   "TEST_20261117_213554"
+  ],
+  "s01": [
+   "TEST_20261204_120150"
+  ],
+  "s02": [
+   "TEST_20261211_134050"
+  ],
+  "s03": [
+   "TEST_20261211_141851"
+  ],
+  "s04": [
+   "TEST_20261211_154648"
+  ]
+ },
+ "reference": {
+  "speed": 0.789,
+  "speed_cv": 0.209,
+  "sway": 0.028,
+  "freeze_ratio": 0.0,
+  "stride_length": 1.004,
+  "stride_cv": 0.049,
+  "walk_z": 0.9808409967802802,
+  "windows": 7744
+ },
+ "check": {
+  "s01": {
+   "session": "TEST_20261204_120150",
+   "usable": 7,
+   "trials": [
+    {
+     "trial": 1,
+     "kind": "unsteady_fall",
+     "dur": 50.7,
+     "drop": 33.0,
+     "walk_z": 1.14,
+     "walk_speed": 0.56,
+     "y_range": [
+      -1.6,
+      1.3
+     ]
+    },
+    {
+     "trial": 2,
+     "kind": "walk_normal",
+     "dur": 37.0,
+     "drop": null,
+     "walk_z": 0.92,
+     "walk_speed": 0.83,
+     "y_range": [
+      -1.6,
+      1.4
+     ]
+    },
+    {
+     "trial": 3,
+     "kind": "freeze_collapse",
+     "dur": 52.3,
+     "drop": 38.2,
+     "walk_z": 1.05,
+     "walk_speed": 0.76,
+     "y_range": [
+      -3.8,
+      1.4
+     ]
+    },
+    {
+     "trial": 4,
+     "kind": "sit_chair",
+     "dur": 37.0,
+     "drop": null,
+     "walk_z": 0.99,
+     "walk_speed": 0.77,
+     "y_range": [
+      -1.8,
+      1.5
+     ]
+    },
+    {
+     "trial": 6,
+     "kind": "crouch",
+     "dur": 50.1,
+     "drop": null,
+     "walk_z": 1.22,
+     "walk_speed": 0.69,
+     "y_range": [
+      -1.6,
+      1.5
+     ]
+    },
+    {
+     "trial": 7,
+     "kind": "freeze_collapse",
+     "dur": 54.9,
+     "drop": 37.1,
+     "walk_z": 1.03,
+     "walk_speed": 0.65,
+     "y_range": [
+      -1.6,
+      1.6
+     ]
+    },
+    {
+     "trial": 8,
+     "kind": "stop_stand",
+     "dur": 45.6,
+     "drop": null,
+     "walk_z": 1.01,
+     "walk_speed": 0.59,
+     "y_range": [
+      -1.4,
+      1.6
+     ]
+    }
+   ]
+  },
+  "s02": {
+   "session": "TEST_20261211_134050",
+   "usable": 8,
+   "trials": [
+    {
+     "trial": 1,
+     "kind": "stop_stand",
+     "dur": 44.3,
+     "drop": null,
+     "walk_z": 0.99,
+     "walk_speed": 0.88,
+     "y_range": [
+      -1.7,
+      1.5
+     ]
+    },
+    {
+     "trial": 2,
+     "kind": "unsteady_fall",
+     "dur": 49.0,
+     "drop": 31.7,
+     "walk_z": 1.11,
+     "walk_speed": 0.8,
+     "y_range": [
+      -1.5,
+      1.5
+     ]
+    },
+    {
+     "trial": 3,
+     "kind": "freeze_collapse",
+     "dur": 53.2,
+     "drop": 34.4,
+     "walk_z": 1.11,
+     "walk_speed": 0.92,
+     "y_range": [
+      -1.7,
+      1.4
+     ]
+    },
+    {
+     "trial": 4,
+     "kind": "crouch",
+     "dur": 48.6,
+     "drop": null,
+     "walk_z": 1.37,
+     "walk_speed": 1.03,
+     "y_range": [
+      -1.5,
+      1.4
+     ]
+    },
+    {
+     "trial": 5,
+     "kind": "walk_normal",
+     "dur": 36.1,
+     "drop": null,
+     "walk_z": 1.31,
+     "walk_speed": 0.99,
+     "y_range": [
+      -1.6,
+      1.5
+     ]
+    },
+    {
+     "trial": 6,
+     "kind": "unsteady_fall",
+     "dur": 49.1,
+     "drop": 30.3,
+     "walk_z": 1.09,
+     "walk_speed": 1.08,
+     "y_range": [
+      -1.8,
+      1.4
+     ]
+    },
+    {
+     "trial": 7,
+     "kind": "sit_chair",
+     "dur": 35.5,
+     "drop": null,
+     "walk_z": 1.3,
+     "walk_speed": 0.87,
+     "y_range": [
+      -1.6,
+      1.5
+     ]
+    },
+    {
+     "trial": 8,
+     "kind": "freeze_collapse",
+     "dur": 53.2,
+     "drop": 34.0,
+     "walk_z": 1.29,
+     "walk_speed": 1.06,
+     "y_range": [
+      -1.7,
+      1.3
+     ]
+    }
+   ]
+  },
+  "s03": {
+   "session": "TEST_20261211_141851",
+   "usable": 8,
+   "trials": [
+    {
+     "trial": 1,
+     "kind": "freeze_collapse",
+     "dur": 53.2,
+     "drop": 37.7,
+     "walk_z": 1.25,
+     "walk_speed": 0.38,
+     "y_range": [
+      -1.5,
+      1.1
+     ]
+    },
+    {
+     "trial": 2,
+     "kind": "crouch",
+     "dur": 48.7,
+     "drop": null,
+     "walk_z": 1.09,
+     "walk_speed": 1.07,
+     "y_range": [
+      -1.7,
+      1.0
+     ]
+    },
+    {
+     "trial": 3,
+     "kind": "walk_normal",
+     "dur": 36.1,
+     "drop": null,
+     "walk_z": 1.13,
+     "walk_speed": 1.27,
+     "y_range": [
+      -1.7,
+      1.2
+     ]
+    },
+    {
+     "trial": 4,
+     "kind": "unsteady_fall",
+     "dur": 49.1,
+     "drop": 28.1,
+     "walk_z": 1.09,
+     "walk_speed": 1.21,
+     "y_range": [
+      -1.5,
+      1.3
+     ]
+    },
+    {
+     "trial": 5,
+     "kind": "sit_chair",
+     "dur": 35.6,
+     "drop": null,
+     "walk_z": 1.02,
+     "walk_speed": 1.47,
+     "y_range": [
+      -1.6,
+      1.2
+     ]
+    },
+    {
+     "trial": 6,
+     "kind": "freeze_collapse",
+     "dur": 53.2,
+     "drop": 33.8,
+     "walk_z": 0.99,
+     "walk_speed": 1.34,
+     "y_range": [
+      -1.8,
+      1.1
+     ]
+    },
+    {
+     "trial": 7,
+     "kind": "stop_stand",
+     "dur": 44.3,
+     "drop": null,
+     "walk_z": 1.04,
+     "walk_speed": 1.28,
+     "y_range": [
+      -1.9,
+      1.2
+     ]
+    },
+    {
+     "trial": 8,
+     "kind": "unsteady_fall",
+     "dur": 49.2,
+     "drop": 29.7,
+     "walk_z": 1.1,
+     "walk_speed": 1.27,
+     "y_range": [
+      -1.6,
+      1.1
+     ]
+    }
+   ]
+  },
+  "s04": {
+   "session": "TEST_20261211_154648",
+   "usable": 8,
+   "trials": [
+    {
+     "trial": 1,
+     "kind": "unsteady_fall",
+     "dur": 37.3,
+     "drop": 32.3,
+     "walk_z": 0.98,
+     "walk_speed": 0.5,
+     "y_range": [
+      -1.8,
+      3.1
+     ]
+    },
+    {
+     "trial": 2,
+     "kind": "walk_normal",
+     "dur": 36.1,
+     "drop": null,
+     "walk_z": 1.04,
+     "walk_speed": 0.68,
+     "y_range": [
+      -1.8,
+      1.6
+     ]
+    },
+    {
+     "trial": 3,
+     "kind": "freeze_collapse",
+     "dur": 53.2,
+     "drop": 36.4,
+     "walk_z": 0.93,
+     "walk_speed": 0.62,
+     "y_range": [
+      -1.9,
+      1.6
+     ]
+    },
+    {
+     "trial": 4,
+     "kind": "sit_chair",
+     "dur": 35.6,
+     "drop": null,
+     "walk_z": 1.03,
+     "walk_speed": 0.56,
+     "y_range": [
+      -1.8,
+      1.5
+     ]
+    },
+    {
+     "trial": 5,
+     "kind": "unsteady_fall",
+     "dur": 49.2,
+     "drop": 30.5,
+     "walk_z": 0.9,
+     "walk_speed": 0.55,
+     "y_range": [
+      -2.0,
+      1.5
+     ]
+    },
+    {
+     "trial": 6,
+     "kind": "crouch",
+     "dur": 48.7,
+     "drop": null,
+     "walk_z": 1.02,
+     "walk_speed": 0.56,
+     "y_range": [
+      -1.9,
+      1.5
+     ]
+    },
+    {
+     "trial": 7,
+     "kind": "freeze_collapse",
+     "dur": 53.2,
+     "drop": 36.2,
+     "walk_z": 0.91,
+     "walk_speed": 0.58,
+     "y_range": [
+      -1.8,
+      1.6
+     ]
+    },
+    {
+     "trial": 8,
+     "kind": "stop_stand",
+     "dur": 44.3,
+     "drop": null,
+     "walk_z": 0.76,
+     "walk_speed": 0.54,
+     "y_range": [
+      -2.0,
+      1.5
+     ]
+    }
+   ]
+  }
+ },
+ "deployed_v3": {
+  "threshold": 0.5,
+  "seen_in_training": [
+   "lee",
+   "kim"
+  ],
+  "by_person": {
+   "lee": {
+    "caught": 11,
+    "falls": 11,
+    "control_alarm": 1,
+    "controls": 12,
+    "mean_lead": 4.66
+   },
+   "kim": {
+    "caught": 11,
+    "falls": 12,
+    "control_alarm": 0,
+    "controls": 12,
+    "mean_lead": 2.43
+   },
+   "vic": {
+    "caught": 9,
+    "falls": 11,
+    "control_alarm": 5,
+    "controls": 12,
+    "mean_lead": 6.27
+   },
+   "park": {
+    "caught": 4,
+    "falls": 9,
+    "control_alarm": 7,
+    "controls": 12,
+    "mean_lead": 4.89
+   },
+   "s01": {
+    "caught": 2,
+    "falls": 3,
+    "control_alarm": 0,
+    "controls": 4,
+    "mean_lead": 6.11
+   },
+   "s02": {
+    "caught": 2,
+    "falls": 4,
+    "control_alarm": 2,
+    "controls": 4,
+    "mean_lead": 4.69
+   },
+   "s03": {
+    "caught": 3,
+    "falls": 4,
+    "control_alarm": 0,
+    "controls": 4,
+    "mean_lead": 3.71
+   },
+   "s04": {
+    "caught": 2,
+    "falls": 4,
+    "control_alarm": 2,
+    "controls": 4,
+    "mean_lead": 5.01
+   }
+  }
+ },
+ "retrain": {
+  "a_old_room_people_only": {
+   "all": [
+    {
+     "threshold": 0.2,
+     "caught": 54,
+     "falls": 58,
+     "control_alarm": 53,
+     "controls": 64,
+     "mean_lead": 7.87,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 6.89
+      },
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 3.93
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 10.65
+      },
+      "park": {
+       "caught": 8,
+       "falls": 9,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 11.31
+      },
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 7.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.89
+      },
+      "s03": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.2
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 10.34
+      }
+     }
+    },
+    {
+     "threshold": 0.225,
+     "caught": 54,
+     "falls": 58,
+     "control_alarm": 52,
+     "controls": 64,
+     "mean_lead": 7.25,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 6.21
+      },
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 3.66
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 10.45
+      },
+      "park": {
+       "caught": 8,
+       "falls": 9,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 9.88
+      },
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.73
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.89
+      },
+      "s03": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.83
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.59
+      }
+     }
+    },
+    {
+     "threshold": 0.25,
+     "caught": 53,
+     "falls": 58,
+     "control_alarm": 51,
+     "controls": 64,
+     "mean_lead": 7.03,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 6.11
+      },
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 3.56
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 10.3
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 9.57
+      },
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.39
+      },
+      "s03": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.7
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.47
+      }
+     }
+    },
+    {
+     "threshold": 0.275,
+     "caught": 53,
+     "falls": 58,
+     "control_alarm": 47,
+     "controls": 64,
+     "mean_lead": 6.76,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 5.93
+      },
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 3.56
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 9.65
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 9.14
+      },
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.89
+      },
+      "s03": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.58
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.22
+      }
+     }
+    },
+    {
+     "threshold": 0.3,
+     "caught": 52,
+     "falls": 58,
+     "control_alarm": 41,
+     "controls": 64,
+     "mean_lead": 6.07,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 5.61
+      },
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 3.43
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 9.55
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 5.5
+      },
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.89
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 5.05
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 8.34
+      }
+     }
+    },
+    {
+     "threshold": 0.325,
+     "caught": 50,
+     "falls": 58,
+     "control_alarm": 38,
+     "controls": 64,
+     "mean_lead": 5.83,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 4.84
+      },
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 3.34
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 9.45
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 5.43
+      },
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.88
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.11
+      }
+     }
+    },
+    {
+     "threshold": 0.35,
+     "caught": 49,
+     "falls": 58,
+     "control_alarm": 36,
+     "controls": 64,
+     "mean_lead": 5.48,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 4.3
+      },
+      "kim": {
+       "caught": 10,
+       "falls": 12,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 3.45
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 7,
+       "controls": 12,
+       "mean_lead": 8.95
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 5.29
+      },
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.88
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 6.11
+      }
+     }
+    },
+    {
+     "threshold": 0.375,
+     "caught": 48,
+     "falls": 58,
+     "control_alarm": 33,
+     "controls": 64,
+     "mean_lead": 5.01,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 4.02
+      },
+      "kim": {
+       "caught": 10,
+       "falls": 12,
+       "control_alarm": 7,
+       "controls": 12,
+       "mean_lead": 3.15
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 8.5
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 3.43
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.36
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.71
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 5.94
+      }
+     }
+    },
+    {
+     "threshold": 0.4,
+     "caught": 47,
+     "falls": 58,
+     "control_alarm": 29,
+     "controls": 64,
+     "mean_lead": 4.57,
+     "by_person": {
+      "lee": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 3.85
+      },
+      "kim": {
+       "caught": 10,
+       "falls": 12,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 2.2
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 7.65
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 3.29
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.71
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.78
+      }
+     }
+    },
+    {
+     "threshold": 0.425,
+     "caught": 42,
+     "falls": 58,
+     "control_alarm": 25,
+     "controls": 64,
+     "mean_lead": 4.2,
+     "by_person": {
+      "lee": {
+       "caught": 8,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 3.91
+      },
+      "kim": {
+       "caught": 10,
+       "falls": 12,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 2.15
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 5.4
+      },
+      "park": {
+       "caught": 4,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 4.89
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.19
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.55
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.61
+      }
+     }
+    },
+    {
+     "threshold": 0.45,
+     "caught": 35,
+     "falls": 58,
+     "control_alarm": 21,
+     "controls": 64,
+     "mean_lead": 4.45,
+     "by_person": {
+      "lee": {
+       "caught": 8,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 3.91
+      },
+      "kim": {
+       "caught": 9,
+       "falls": 12,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 2.17
+      },
+      "vic": {
+       "caught": 8,
+       "falls": 11,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 6.06
+      },
+      "park": {
+       "caught": 2,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 9.47
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 4.94
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s04": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.17
+      }
+     }
+    },
+    {
+     "threshold": 0.475,
+     "caught": 30,
+     "falls": 58,
+     "control_alarm": 15,
+     "controls": 64,
+     "mean_lead": 4.12,
+     "by_person": {
+      "lee": {
+       "caught": 7,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 2.16
+      },
+      "kim": {
+       "caught": 7,
+       "falls": 12,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 2.06
+      },
+      "vic": {
+       "caught": 7,
+       "falls": 11,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 6.21
+      },
+      "park": {
+       "caught": 2,
+       "falls": 9,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 9.47
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 4.69
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.5,
+     "caught": 28,
+     "falls": 58,
+     "control_alarm": 11,
+     "controls": 64,
+     "mean_lead": 4.16,
+     "by_person": {
+      "lee": {
+       "caught": 6,
+       "falls": 11,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 2.09
+      },
+      "kim": {
+       "caught": 6,
+       "falls": 12,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 1.87
+      },
+      "vic": {
+       "caught": 7,
+       "falls": 11,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 6.21
+      },
+      "park": {
+       "caught": 2,
+       "falls": 9,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 8.97
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.69
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.21
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.525,
+     "caught": 25,
+     "falls": 58,
+     "control_alarm": 8,
+     "controls": 64,
+     "mean_lead": 3.56,
+     "by_person": {
+      "lee": {
+       "caught": 6,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.84
+      },
+      "kim": {
+       "caught": 5,
+       "falls": 12,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 1.64
+      },
+      "vic": {
+       "caught": 5,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 4.83
+      },
+      "park": {
+       "caught": 2,
+       "falls": 9,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 8.72
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.61
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.69
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.21
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.55,
+     "caught": 18,
+     "falls": 58,
+     "control_alarm": 7,
+     "controls": 64,
+     "mean_lead": 3.56,
+     "by_person": {
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 3.2
+      },
+      "kim": {
+       "caught": 4,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.55
+      },
+      "vic": {
+       "caught": 5,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 4.53
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.61
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.44
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.575,
+     "caught": 14,
+     "falls": 58,
+     "control_alarm": 7,
+     "controls": 64,
+     "mean_lead": 3.74,
+     "by_person": {
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 3.2
+      },
+      "kim": {
+       "caught": 2,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.69
+      },
+      "vic": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 5.27
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.61
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.44
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.6,
+     "caught": 12,
+     "falls": 58,
+     "control_alarm": 4,
+     "controls": 64,
+     "mean_lead": 3.91,
+     "by_person": {
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 3.2
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.61
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.44
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.625,
+     "caught": 11,
+     "falls": 58,
+     "control_alarm": 4,
+     "controls": 64,
+     "mean_lead": 3.81,
+     "by_person": {
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 3.04
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.36
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.5
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.65,
+     "caught": 11,
+     "falls": 58,
+     "control_alarm": 4,
+     "controls": 64,
+     "mean_lead": 3.77,
+     "by_person": {
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 3.04
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.5
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.675,
+     "caught": 10,
+     "falls": 58,
+     "control_alarm": 3,
+     "controls": 64,
+     "mean_lead": 4.02,
+     "by_person": {
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 3.04
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.25
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.7,
+     "caught": 10,
+     "falls": 58,
+     "control_alarm": 2,
+     "controls": 64,
+     "mean_lead": 3.92,
+     "by_person": {
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.7
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.25
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.725,
+     "caught": 10,
+     "falls": 58,
+     "control_alarm": 2,
+     "controls": 64,
+     "mean_lead": 3.87,
+     "by_person": {
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.7
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.04
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.25
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.75,
+     "caught": 9,
+     "falls": 58,
+     "control_alarm": 1,
+     "controls": 64,
+     "mean_lead": 3.96,
+     "by_person": {
+      "lee": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.8
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.04
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 5.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.775,
+     "caught": 8,
+     "falls": 58,
+     "control_alarm": 1,
+     "controls": 64,
+     "mean_lead": 3.6,
+     "by_person": {
+      "lee": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.8
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 5.73
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.86
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 5.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.8,
+     "caught": 5,
+     "falls": 58,
+     "control_alarm": 0,
+     "controls": 64,
+     "mean_lead": 3.34,
+     "by_person": {
+      "lee": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.26
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 5.73
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 1,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.66
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    }
+   ],
+   "students": [
+    {
+     "threshold": 0.2,
+     "caught": 14,
+     "falls": 15,
+     "control_alarm": 13,
+     "controls": 16,
+     "mean_lead": 7.79,
+     "by_person": {
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 7.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.89
+      },
+      "s03": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.2
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 10.34
+      }
+     }
+    },
+    {
+     "threshold": 0.225,
+     "caught": 14,
+     "falls": 15,
+     "control_alarm": 12,
+     "controls": 16,
+     "mean_lead": 7.11,
+     "by_person": {
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.73
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.89
+      },
+      "s03": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.83
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.59
+      }
+     }
+    },
+    {
+     "threshold": 0.25,
+     "caught": 14,
+     "falls": 15,
+     "control_alarm": 12,
+     "controls": 16,
+     "mean_lead": 6.86,
+     "by_person": {
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.39
+      },
+      "s03": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.7
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.47
+      }
+     }
+    },
+    {
+     "threshold": 0.275,
+     "caught": 14,
+     "falls": 15,
+     "control_alarm": 12,
+     "controls": 16,
+     "mean_lead": 6.65,
+     "by_person": {
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.89
+      },
+      "s03": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.58
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.22
+      }
+     }
+    },
+    {
+     "threshold": 0.3,
+     "caught": 13,
+     "falls": 15,
+     "control_alarm": 11,
+     "controls": 16,
+     "mean_lead": 6.34,
+     "by_person": {
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.89
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 5.05
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 8.34
+      }
+     }
+    },
+    {
+     "threshold": 0.325,
+     "caught": 11,
+     "falls": 15,
+     "control_alarm": 10,
+     "controls": 16,
+     "mean_lead": 6.28,
+     "by_person": {
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.88
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.11
+      }
+     }
+    },
+    {
+     "threshold": 0.35,
+     "caught": 11,
+     "falls": 15,
+     "control_alarm": 10,
+     "controls": 16,
+     "mean_lead": 5.46,
+     "by_person": {
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.88
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 6.11
+      }
+     }
+    },
+    {
+     "threshold": 0.375,
+     "caught": 10,
+     "falls": 15,
+     "control_alarm": 10,
+     "controls": 16,
+     "mean_lead": 5.56,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.36
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.71
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 5.94
+      }
+     }
+    },
+    {
+     "threshold": 0.4,
+     "caught": 10,
+     "falls": 15,
+     "control_alarm": 8,
+     "controls": 16,
+     "mean_lead": 5.46,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.71
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.78
+      }
+     }
+    },
+    {
+     "threshold": 0.425,
+     "caught": 10,
+     "falls": 15,
+     "control_alarm": 7,
+     "controls": 16,
+     "mean_lead": 5.01,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.19
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.55
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.61
+      }
+     }
+    },
+    {
+     "threshold": 0.45,
+     "caught": 8,
+     "falls": 15,
+     "control_alarm": 5,
+     "controls": 16,
+     "mean_lead": 4.68,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 4.94
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s04": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.17
+      }
+     }
+    },
+    {
+     "threshold": 0.475,
+     "caught": 7,
+     "falls": 15,
+     "control_alarm": 3,
+     "controls": 16,
+     "mean_lead": 4.53,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 4.69
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.5,
+     "caught": 7,
+     "falls": 15,
+     "control_alarm": 2,
+     "controls": 16,
+     "mean_lead": 4.46,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.69
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.21
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.525,
+     "caught": 7,
+     "falls": 15,
+     "control_alarm": 2,
+     "controls": 16,
+     "mean_lead": 4.03,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.61
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.69
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.21
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.55,
+     "caught": 6,
+     "falls": 15,
+     "control_alarm": 2,
+     "controls": 16,
+     "mean_lead": 4.27,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.61
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.44
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.575,
+     "caught": 6,
+     "falls": 15,
+     "control_alarm": 2,
+     "controls": 16,
+     "mean_lead": 3.93,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.61
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.44
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.6,
+     "caught": 6,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 3.93,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.61
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.44
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.625,
+     "caught": 5,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 3.82,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.36
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.5
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.65,
+     "caught": 5,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 3.72,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.5
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.675,
+     "caught": 4,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 4.34,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.25
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.7,
+     "caught": 4,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 4.34,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.25
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.725,
+     "caught": 4,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 4.34,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.25
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.75,
+     "caught": 4,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 4.21,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 5.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.775,
+     "caught": 4,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 4.09,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.86
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 5.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.8,
+     "caught": 2,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 3.77,
+     "by_person": {
+      "s01": {
+       "caught": 1,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.66
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    }
+   ]
+  },
+  "b_everyone_else": {
+   "all": [
+    {
+     "threshold": 0.2,
+     "caught": 54,
+     "falls": 58,
+     "control_alarm": 55,
+     "controls": 64,
+     "mean_lead": 7.96,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 7.34
+      },
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 4.16
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 12,
+       "controls": 12,
+       "mean_lead": 10.65
+      },
+      "park": {
+       "caught": 9,
+       "falls": 9,
+       "control_alarm": 12,
+       "controls": 12,
+       "mean_lead": 10.78
+      },
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 7.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.89
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.05
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.72
+      }
+     }
+    },
+    {
+     "threshold": 0.225,
+     "caught": 53,
+     "falls": 58,
+     "control_alarm": 53,
+     "controls": 64,
+     "mean_lead": 7.58,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 6.34
+      },
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 3.88
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 10.6
+      },
+      "park": {
+       "caught": 8,
+       "falls": 9,
+       "control_alarm": 12,
+       "controls": 12,
+       "mean_lead": 11.31
+      },
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.73
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.89
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.55
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.59
+      }
+     }
+    },
+    {
+     "threshold": 0.25,
+     "caught": 53,
+     "falls": 58,
+     "control_alarm": 51,
+     "controls": 64,
+     "mean_lead": 7.25,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 6.11
+      },
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 3.61
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 10.35
+      },
+      "park": {
+       "caught": 8,
+       "falls": 9,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 10.38
+      },
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.72
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.38
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.59
+      }
+     }
+    },
+    {
+     "threshold": 0.275,
+     "caught": 53,
+     "falls": 58,
+     "control_alarm": 50,
+     "controls": 64,
+     "mean_lead": 6.62,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 5.75
+      },
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 3.52
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 9.6
+      },
+      "park": {
+       "caught": 8,
+       "falls": 9,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 8.06
+      },
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.39
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.05
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.47
+      }
+     }
+    },
+    {
+     "threshold": 0.3,
+     "caught": 51,
+     "falls": 58,
+     "control_alarm": 45,
+     "controls": 64,
+     "mean_lead": 6.38,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 7,
+       "controls": 12,
+       "mean_lead": 5.71
+      },
+      "kim": {
+       "caught": 10,
+       "falls": 12,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 3.6
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 9.6
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 6.79
+      },
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.89
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.05
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 8.47
+      }
+     }
+    },
+    {
+     "threshold": 0.325,
+     "caught": 50,
+     "falls": 58,
+     "control_alarm": 40,
+     "controls": 64,
+     "mean_lead": 6.11,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 7,
+       "controls": 12,
+       "mean_lead": 5.25
+      },
+      "kim": {
+       "caught": 10,
+       "falls": 12,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 3.6
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 7,
+       "controls": 12,
+       "mean_lead": 9.5
+      },
+      "park": {
+       "caught": 6,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 5.88
+      },
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.89
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 4.71
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 8.34
+      }
+     }
+    },
+    {
+     "threshold": 0.35,
+     "caught": 49,
+     "falls": 58,
+     "control_alarm": 37,
+     "controls": 64,
+     "mean_lead": 5.86,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 4.16
+      },
+      "kim": {
+       "caught": 10,
+       "falls": 12,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 3.6
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 9.4
+      },
+      "park": {
+       "caught": 6,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 5.79
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.61
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.89
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 4.05
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 8.34
+      }
+     }
+    },
+    {
+     "threshold": 0.375,
+     "caught": 47,
+     "falls": 58,
+     "control_alarm": 33,
+     "controls": 64,
+     "mean_lead": 5.4,
+     "by_person": {
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 3.89
+      },
+      "kim": {
+       "caught": 10,
+       "falls": 12,
+       "control_alarm": 7,
+       "controls": 12,
+       "mean_lead": 2.55
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 8.5
+      },
+      "park": {
+       "caught": 5,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 6.24
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.61
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.88
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 8.34
+      }
+     }
+    },
+    {
+     "threshold": 0.4,
+     "caught": 44,
+     "falls": 58,
+     "control_alarm": 29,
+     "controls": 64,
+     "mean_lead": 4.72,
+     "by_person": {
+      "lee": {
+       "caught": 9,
+       "falls": 11,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 3.77
+      },
+      "kim": {
+       "caught": 10,
+       "falls": 12,
+       "control_alarm": 7,
+       "controls": 12,
+       "mean_lead": 2.35
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 7.75
+      },
+      "park": {
+       "caught": 5,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 4.14
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.71
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.94
+      }
+     }
+    },
+    {
+     "threshold": 0.425,
+     "caught": 41,
+     "falls": 58,
+     "control_alarm": 27,
+     "controls": 64,
+     "mean_lead": 4.39,
+     "by_person": {
+      "lee": {
+       "caught": 8,
+       "falls": 11,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 3.23
+      },
+      "kim": {
+       "caught": 10,
+       "falls": 12,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 2.35
+      },
+      "vic": {
+       "caught": 9,
+       "falls": 11,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 6.6
+      },
+      "park": {
+       "caught": 4,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 4.89
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.71
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.78
+      }
+     }
+    },
+    {
+     "threshold": 0.45,
+     "caught": 39,
+     "falls": 58,
+     "control_alarm": 20,
+     "controls": 64,
+     "mean_lead": 4.39,
+     "by_person": {
+      "lee": {
+       "caught": 8,
+       "falls": 11,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 3.16
+      },
+      "kim": {
+       "caught": 10,
+       "falls": 12,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 2.15
+      },
+      "vic": {
+       "caught": 8,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 6.81
+      },
+      "park": {
+       "caught": 3,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 6.43
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.19
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.55
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.78
+      }
+     }
+    },
+    {
+     "threshold": 0.475,
+     "caught": 32,
+     "falls": 58,
+     "control_alarm": 16,
+     "controls": 64,
+     "mean_lead": 4.33,
+     "by_person": {
+      "lee": {
+       "caught": 7,
+       "falls": 11,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 2.59
+      },
+      "kim": {
+       "caught": 8,
+       "falls": 12,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 2.45
+      },
+      "vic": {
+       "caught": 7,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 6.13
+      },
+      "park": {
+       "caught": 2,
+       "falls": 9,
+       "control_alarm": 7,
+       "controls": 12,
+       "mean_lead": 9.47
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.94
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.55
+      },
+      "s04": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.31
+      }
+     }
+    },
+    {
+     "threshold": 0.5,
+     "caught": 28,
+     "falls": 58,
+     "control_alarm": 12,
+     "controls": 64,
+     "mean_lead": 4.24,
+     "by_person": {
+      "lee": {
+       "caught": 5,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.85
+      },
+      "kim": {
+       "caught": 7,
+       "falls": 12,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 2.2
+      },
+      "vic": {
+       "caught": 7,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 6.13
+      },
+      "park": {
+       "caught": 2,
+       "falls": 9,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 9.47
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.69
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.55
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.525,
+     "caught": 20,
+     "falls": 58,
+     "control_alarm": 10,
+     "controls": 64,
+     "mean_lead": 4.02,
+     "by_person": {
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.52
+      },
+      "kim": {
+       "caught": 4,
+       "falls": 12,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 1.67
+      },
+      "vic": {
+       "caught": 4,
+       "falls": 11,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 4.73
+      },
+      "park": {
+       "caught": 2,
+       "falls": 9,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 8.97
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.69
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.21
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.55,
+     "caught": 17,
+     "falls": 58,
+     "control_alarm": 7,
+     "controls": 64,
+     "mean_lead": 3.18,
+     "by_person": {
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.19
+      },
+      "kim": {
+       "caught": 4,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.67
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 6.29
+      },
+      "park": {
+       "caught": 1,
+       "falls": 9,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 2.5
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.61
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.21
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.575,
+     "caught": 13,
+     "falls": 58,
+     "control_alarm": 6,
+     "controls": 64,
+     "mean_lead": 3.52,
+     "by_person": {
+      "lee": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.89
+      },
+      "kim": {
+       "caught": 3,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.58
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      },
+      "park": {
+       "caught": 1,
+       "falls": 9,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 2.0
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.61
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.0
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.6,
+     "caught": 11,
+     "falls": 58,
+     "control_alarm": 4,
+     "controls": 64,
+     "mean_lead": 3.74,
+     "by_person": {
+      "lee": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.89
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      },
+      "park": {
+       "caught": 1,
+       "falls": 9,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 2.0
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.36
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.625,
+     "caught": 10,
+     "falls": 58,
+     "control_alarm": 3,
+     "controls": 64,
+     "mean_lead": 3.91,
+     "by_person": {
+      "lee": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.89
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.36
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.65,
+     "caught": 10,
+     "falls": 58,
+     "control_alarm": 3,
+     "controls": 64,
+     "mean_lead": 3.91,
+     "by_person": {
+      "lee": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.89
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.36
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.675,
+     "caught": 10,
+     "falls": 58,
+     "control_alarm": 2,
+     "controls": 64,
+     "mean_lead": 3.86,
+     "by_person": {
+      "lee": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.89
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.7,
+     "caught": 9,
+     "falls": 58,
+     "control_alarm": 2,
+     "controls": 64,
+     "mean_lead": 4.04,
+     "by_person": {
+      "lee": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.39
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.725,
+     "caught": 9,
+     "falls": 58,
+     "control_alarm": 1,
+     "controls": 64,
+     "mean_lead": 3.93,
+     "by_person": {
+      "lee": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.39
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.04
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.25
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.75,
+     "caught": 8,
+     "falls": 58,
+     "control_alarm": 1,
+     "controls": 64,
+     "mean_lead": 4.11,
+     "by_person": {
+      "lee": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.76
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.04
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.86
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.25
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.775,
+     "caught": 7,
+     "falls": 58,
+     "control_alarm": 1,
+     "controls": 64,
+     "mean_lead": 4.11,
+     "by_person": {
+      "lee": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.26
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.04
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 1,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.66
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 5.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.8,
+     "caught": 5,
+     "falls": 58,
+     "control_alarm": 1,
+     "controls": 64,
+     "mean_lead": 3.34,
+     "by_person": {
+      "lee": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.26
+      },
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "vic": {
+       "caught": 0,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "s01": {
+       "caught": 1,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.66
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 5.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    }
+   ],
+   "students": [
+    {
+     "threshold": 0.2,
+     "caught": 13,
+     "falls": 15,
+     "control_alarm": 12,
+     "controls": 16,
+     "mean_lead": 7.68,
+     "by_person": {
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 7.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.89
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.05
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.72
+      }
+     }
+    },
+    {
+     "threshold": 0.225,
+     "caught": 13,
+     "falls": 15,
+     "control_alarm": 12,
+     "controls": 16,
+     "mean_lead": 7.14,
+     "by_person": {
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.73
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.89
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.55
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.59
+      }
+     }
+    },
+    {
+     "threshold": 0.25,
+     "caught": 13,
+     "falls": 15,
+     "control_alarm": 12,
+     "controls": 16,
+     "mean_lead": 6.99,
+     "by_person": {
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.72
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.38
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.59
+      }
+     }
+    },
+    {
+     "threshold": 0.275,
+     "caught": 13,
+     "falls": 15,
+     "control_alarm": 12,
+     "controls": 16,
+     "mean_lead": 6.8,
+     "by_person": {
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 6.39
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.05
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 9.47
+      }
+     }
+    },
+    {
+     "threshold": 0.3,
+     "caught": 13,
+     "falls": 15,
+     "control_alarm": 12,
+     "controls": 16,
+     "mean_lead": 6.37,
+     "by_person": {
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 5.89
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.05
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 4,
+       "controls": 4,
+       "mean_lead": 8.47
+      }
+     }
+    },
+    {
+     "threshold": 0.325,
+     "caught": 13,
+     "falls": 15,
+     "control_alarm": 9,
+     "controls": 16,
+     "mean_lead": 6.26,
+     "by_person": {
+      "s01": {
+       "caught": 3,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.4
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.89
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 4.71
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 8.34
+      }
+     }
+    },
+    {
+     "threshold": 0.35,
+     "caught": 12,
+     "falls": 15,
+     "control_alarm": 9,
+     "controls": 16,
+     "mean_lead": 6.36,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.61
+      },
+      "s02": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.89
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 4.05
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 3,
+       "controls": 4,
+       "mean_lead": 8.34
+      }
+     }
+    },
+    {
+     "threshold": 0.375,
+     "caught": 11,
+     "falls": 15,
+     "control_alarm": 7,
+     "controls": 16,
+     "mean_lead": 6.28,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.61
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.88
+      },
+      "s04": {
+       "caught": 4,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 8.34
+      }
+     }
+    },
+    {
+     "threshold": 0.4,
+     "caught": 10,
+     "falls": 15,
+     "control_alarm": 7,
+     "controls": 16,
+     "mean_lead": 5.21,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.71
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.94
+      }
+     }
+    },
+    {
+     "threshold": 0.425,
+     "caught": 10,
+     "falls": 15,
+     "control_alarm": 7,
+     "controls": 16,
+     "mean_lead": 5.16,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.71
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.78
+      }
+     }
+    },
+    {
+     "threshold": 0.45,
+     "caught": 10,
+     "falls": 15,
+     "control_alarm": 6,
+     "controls": 16,
+     "mean_lead": 5.06,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.19
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.55
+      },
+      "s04": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 5.78
+      }
+     }
+    },
+    {
+     "threshold": 0.475,
+     "caught": 8,
+     "falls": 15,
+     "control_alarm": 4,
+     "controls": 16,
+     "mean_lead": 4.88,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.94
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.55
+      },
+      "s04": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 2,
+       "controls": 4,
+       "mean_lead": 6.31
+      }
+     }
+    },
+    {
+     "threshold": 0.5,
+     "caught": 7,
+     "falls": 15,
+     "control_alarm": 3,
+     "controls": 16,
+     "mean_lead": 4.6,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 4.69
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.55
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.525,
+     "caught": 7,
+     "falls": 15,
+     "control_alarm": 2,
+     "controls": 16,
+     "mean_lead": 4.18,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.11
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.69
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.21
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.55,
+     "caught": 7,
+     "falls": 15,
+     "control_alarm": 2,
+     "controls": 16,
+     "mean_lead": 3.68,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.61
+      },
+      "s02": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.44
+      },
+      "s03": {
+       "caught": 3,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.21
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.575,
+     "caught": 5,
+     "falls": 15,
+     "control_alarm": 2,
+     "controls": 16,
+     "mean_lead": 4.12,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.61
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.0
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 1,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.6,
+     "caught": 5,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 3.92,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.36
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.625,
+     "caught": 5,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 3.92,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.36
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.65,
+     "caught": 5,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 3.92,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.36
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.675,
+     "caught": 5,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 3.82,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.38
+      },
+      "s03": {
+       "caught": 2,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.7,
+     "caught": 4,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 4.46,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.725,
+     "caught": 4,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 4.34,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.11
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.25
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.75,
+     "caught": 4,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 4.21,
+     "by_person": {
+      "s01": {
+       "caught": 2,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 3.86
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 6.25
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.775,
+     "caught": 3,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 4.43,
+     "by_person": {
+      "s01": {
+       "caught": 1,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.66
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 5.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    },
+    {
+     "threshold": 0.8,
+     "caught": 3,
+     "falls": 15,
+     "control_alarm": 0,
+     "controls": 16,
+     "mean_lead": 4.43,
+     "by_person": {
+      "s01": {
+       "caught": 1,
+       "falls": 3,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 4.66
+      },
+      "s02": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 2.88
+      },
+      "s03": {
+       "caught": 1,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": 5.75
+      },
+      "s04": {
+       "caught": 0,
+       "falls": 4,
+       "control_alarm": 0,
+       "controls": 4,
+       "mean_lead": null
+      }
+     }
+    }
+   ]
+  }
+ }
+}

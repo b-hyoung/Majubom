@@ -1,0 +1,2234 @@
+{
+ "people": {
+  "lee": 3,
+  "kim": 3,
+  "vic": 3,
+  "park": 3
+ },
+ "models": {
+  "15 inputs (Pi v3 recipe)": {
+   "validation_threshold_2_per_h": 0.48,
+   "at_0.50": {
+    "threshold": 0.5,
+    "real_caught": 16,
+    "real_falls": 43,
+    "real_control_alarm": 7,
+    "real_controls": 48,
+    "real_mean_lead": 3.98,
+    "by_person": {
+     "kim": {
+      "caught": 4,
+      "falls": 12,
+      "control_alarm": 0,
+      "controls": 12,
+      "mean_lead": 2.05
+     },
+     "lee": {
+      "caught": 4,
+      "falls": 11,
+      "control_alarm": 1,
+      "controls": 12,
+      "mean_lead": 2.42
+     },
+     "park": {
+      "caught": 3,
+      "falls": 9,
+      "control_alarm": 4,
+      "controls": 12,
+      "mean_lead": 7.39
+     },
+     "vic": {
+      "caught": 5,
+      "falls": 11,
+      "control_alarm": 2,
+      "controls": 12,
+      "mean_lead": 4.73
+     }
+    },
+    "mock_caught_pct": 48.1,
+    "mock_false_alarms_per_h": 1.59,
+    "mock_mean_lead": 2.35
+   },
+   "best_with_controls_le_25pct": {
+    "threshold": 0.475,
+    "real_caught": 22,
+    "real_falls": 43,
+    "real_control_alarm": 11,
+    "real_controls": 48,
+    "real_mean_lead": 3.8,
+    "by_person": {
+     "kim": {
+      "caught": 6,
+      "falls": 12,
+      "control_alarm": 1,
+      "controls": 12,
+      "mean_lead": 2.15
+     },
+     "lee": {
+      "caught": 7,
+      "falls": 11,
+      "control_alarm": 1,
+      "controls": 12,
+      "mean_lead": 2.02
+     },
+     "park": {
+      "caught": 3,
+      "falls": 9,
+      "control_alarm": 6,
+      "controls": 12,
+      "mean_lead": 7.89
+     },
+     "vic": {
+      "caught": 6,
+      "falls": 11,
+      "control_alarm": 3,
+      "controls": 12,
+      "mean_lead": 5.47
+     }
+    },
+    "mock_caught_pct": 51.9,
+    "mock_false_alarms_per_h": 2.27,
+    "mock_mean_lead": 2.59
+   },
+   "rows": [
+    {
+     "threshold": 0.2,
+     "real_caught": 39,
+     "real_falls": 43,
+     "real_control_alarm": 41,
+     "real_controls": 48,
+     "real_mean_lead": 7.68,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 4.38
+      },
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 6.3
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 12,
+       "controls": 12,
+       "mean_lead": 10.57
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 10.8
+      }
+     },
+     "mock_caught_pct": 75.8,
+     "mock_false_alarms_per_h": 43.54,
+     "mock_mean_lead": 4.58
+    },
+    {
+     "threshold": 0.225,
+     "real_caught": 39,
+     "real_falls": 43,
+     "real_control_alarm": 41,
+     "real_controls": 48,
+     "real_mean_lead": 7.32,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 4.2
+      },
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 6.21
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 12,
+       "controls": 12,
+       "mean_lead": 9.36
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 10.55
+      }
+     },
+     "mock_caught_pct": 72.2,
+     "mock_false_alarms_per_h": 35.58,
+     "mock_mean_lead": 4.21
+    },
+    {
+     "threshold": 0.25,
+     "real_caught": 39,
+     "real_falls": 43,
+     "real_control_alarm": 37,
+     "real_controls": 48,
+     "real_mean_lead": 6.53,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 4.06
+      },
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 5.84
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 7.07
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 9.6
+      }
+     },
+     "mock_caught_pct": 70.5,
+     "mock_false_alarms_per_h": 27.99,
+     "mock_mean_lead": 4.05
+    },
+    {
+     "threshold": 0.275,
+     "real_caught": 39,
+     "real_falls": 43,
+     "real_control_alarm": 36,
+     "real_controls": 48,
+     "real_mean_lead": 6.17,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 3.43
+      },
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 7,
+       "controls": 12,
+       "mean_lead": 5.66
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 6.93
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 9.2
+      }
+     },
+     "mock_caught_pct": 68.8,
+     "mock_false_alarms_per_h": 22.78,
+     "mock_mean_lead": 3.82
+    },
+    {
+     "threshold": 0.3,
+     "real_caught": 39,
+     "real_falls": 43,
+     "real_control_alarm": 35,
+     "real_controls": 48,
+     "real_mean_lead": 5.78,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 3.25
+      },
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 7,
+       "controls": 12,
+       "mean_lead": 5.3
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 5.71
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 9.15
+      }
+     },
+     "mock_caught_pct": 66.4,
+     "mock_false_alarms_per_h": 18.25,
+     "mock_mean_lead": 3.66
+    },
+    {
+     "threshold": 0.325,
+     "real_caught": 38,
+     "real_falls": 43,
+     "real_control_alarm": 28,
+     "real_controls": 48,
+     "real_mean_lead": 5.53,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 2.61
+      },
+      "lee": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 5.12
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 5.64
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 9.05
+      }
+     },
+     "mock_caught_pct": 65.5,
+     "mock_false_alarms_per_h": 13.72,
+     "mock_mean_lead": 3.44
+    },
+    {
+     "threshold": 0.35,
+     "real_caught": 37,
+     "real_falls": 43,
+     "real_control_alarm": 24,
+     "real_controls": 48,
+     "real_mean_lead": 4.55,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 2.34
+      },
+      "lee": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 3.97
+      },
+      "park": {
+       "caught": 6,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 4.91
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 7.35
+      }
+     },
+     "mock_caught_pct": 63.9,
+     "mock_false_alarms_per_h": 10.23,
+     "mock_mean_lead": 3.28
+    },
+    {
+     "threshold": 0.375,
+     "real_caught": 33,
+     "real_falls": 43,
+     "real_control_alarm": 23,
+     "real_controls": 48,
+     "real_mean_lead": 4.61,
+     "by_person": {
+      "kim": {
+       "caught": 10,
+       "falls": 12,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 2.25
+      },
+      "lee": {
+       "caught": 8,
+       "falls": 11,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 3.91
+      },
+      "park": {
+       "caught": 6,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 4.33
+      },
+      "vic": {
+       "caught": 9,
+       "falls": 11,
+       "control_alarm": 7,
+       "controls": 12,
+       "mean_lead": 8.05
+      }
+     },
+     "mock_caught_pct": 61.6,
+     "mock_false_alarms_per_h": 7.78,
+     "mock_mean_lead": 3.14
+    },
+    {
+     "threshold": 0.4,
+     "real_caught": 30,
+     "real_falls": 43,
+     "real_control_alarm": 22,
+     "real_controls": 48,
+     "real_mean_lead": 4.75,
+     "by_person": {
+      "kim": {
+       "caught": 8,
+       "falls": 12,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 2.11
+      },
+      "lee": {
+       "caught": 8,
+       "falls": 11,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 3.6
+      },
+      "park": {
+       "caught": 5,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 4.96
+      },
+      "vic": {
+       "caught": 9,
+       "falls": 11,
+       "control_alarm": 7,
+       "controls": 12,
+       "mean_lead": 7.99
+      }
+     },
+     "mock_caught_pct": 58.6,
+     "mock_false_alarms_per_h": 6.06,
+     "mock_mean_lead": 3.07
+    },
+    {
+     "threshold": 0.425,
+     "real_caught": 26,
+     "real_falls": 43,
+     "real_control_alarm": 19,
+     "real_controls": 48,
+     "real_mean_lead": 4.69,
+     "by_person": {
+      "kim": {
+       "caught": 7,
+       "falls": 12,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 2.13
+      },
+      "lee": {
+       "caught": 7,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 2.45
+      },
+      "park": {
+       "caught": 4,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 5.98
+      },
+      "vic": {
+       "caught": 8,
+       "falls": 11,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 8.23
+      }
+     },
+     "mock_caught_pct": 56.2,
+     "mock_false_alarms_per_h": 4.72,
+     "mock_mean_lead": 2.91
+    },
+    {
+     "threshold": 0.45,
+     "real_caught": 24,
+     "real_falls": 43,
+     "real_control_alarm": 13,
+     "real_controls": 48,
+     "real_mean_lead": 4.9,
+     "by_person": {
+      "kim": {
+       "caught": 6,
+       "falls": 12,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 2.15
+      },
+      "lee": {
+       "caught": 7,
+       "falls": 11,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 2.16
+      },
+      "park": {
+       "caught": 3,
+       "falls": 9,
+       "control_alarm": 7,
+       "controls": 12,
+       "mean_lead": 7.89
+      },
+      "vic": {
+       "caught": 8,
+       "falls": 11,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 8.23
+      }
+     },
+     "mock_caught_pct": 53.8,
+     "mock_false_alarms_per_h": 3.37,
+     "mock_mean_lead": 2.8
+    },
+    {
+     "threshold": 0.475,
+     "real_caught": 22,
+     "real_falls": 43,
+     "real_control_alarm": 11,
+     "real_controls": 48,
+     "real_mean_lead": 3.8,
+     "by_person": {
+      "kim": {
+       "caught": 6,
+       "falls": 12,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 2.15
+      },
+      "lee": {
+       "caught": 7,
+       "falls": 11,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 2.02
+      },
+      "park": {
+       "caught": 3,
+       "falls": 9,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 7.89
+      },
+      "vic": {
+       "caught": 6,
+       "falls": 11,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 5.47
+      }
+     },
+     "mock_caught_pct": 51.9,
+     "mock_false_alarms_per_h": 2.27,
+     "mock_mean_lead": 2.59
+    },
+    {
+     "threshold": 0.5,
+     "real_caught": 16,
+     "real_falls": 43,
+     "real_control_alarm": 7,
+     "real_controls": 48,
+     "real_mean_lead": 3.98,
+     "by_person": {
+      "kim": {
+       "caught": 4,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.05
+      },
+      "lee": {
+       "caught": 4,
+       "falls": 11,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 2.42
+      },
+      "park": {
+       "caught": 3,
+       "falls": 9,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 7.39
+      },
+      "vic": {
+       "caught": 5,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 4.73
+      }
+     },
+     "mock_caught_pct": 48.1,
+     "mock_false_alarms_per_h": 1.59,
+     "mock_mean_lead": 2.35
+    },
+    {
+     "threshold": 0.525,
+     "real_caught": 12,
+     "real_falls": 43,
+     "real_control_alarm": 7,
+     "real_controls": 48,
+     "real_mean_lead": 3.32,
+     "by_person": {
+      "kim": {
+       "caught": 3,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.38
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 3.2
+      },
+      "park": {
+       "caught": 2,
+       "falls": 9,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 3.36
+      },
+      "vic": {
+       "caught": 4,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 4.85
+      }
+     },
+     "mock_caught_pct": 44.1,
+     "mock_false_alarms_per_h": 0.98,
+     "mock_mean_lead": 2.27
+    },
+    {
+     "threshold": 0.55,
+     "real_caught": 10,
+     "real_falls": 43,
+     "real_control_alarm": 6,
+     "real_controls": 48,
+     "real_mean_lead": 3.67,
+     "by_person": {
+      "kim": {
+       "caught": 2,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.65
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 3.2
+      },
+      "park": {
+       "caught": 2,
+       "falls": 9,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 3.36
+      },
+      "vic": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 5.67
+      }
+     },
+     "mock_caught_pct": 42.2,
+     "mock_false_alarms_per_h": 0.55,
+     "mock_mean_lead": 2.13
+    },
+    {
+     "threshold": 0.575,
+     "real_caught": 9,
+     "real_falls": 43,
+     "real_control_alarm": 4,
+     "real_controls": 48,
+     "real_mean_lead": 3.72,
+     "by_person": {
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 3.04
+      },
+      "park": {
+       "caught": 2,
+       "falls": 9,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 3.36
+      },
+      "vic": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 5.51
+      }
+     },
+     "mock_caught_pct": 40.0,
+     "mock_false_alarms_per_h": 0.24,
+     "mock_mean_lead": 2.07
+    },
+    {
+     "threshold": 0.6,
+     "real_caught": 8,
+     "real_falls": 43,
+     "real_control_alarm": 2,
+     "real_controls": 48,
+     "real_mean_lead": 3.7,
+     "by_person": {
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 3.04
+      },
+      "park": {
+       "caught": 2,
+       "falls": 9,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 3.36
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      }
+     },
+     "mock_caught_pct": 37.8,
+     "mock_false_alarms_per_h": 0.12,
+     "mock_mean_lead": 2.05
+    },
+    {
+     "threshold": 0.625,
+     "real_caught": 8,
+     "real_falls": 43,
+     "real_control_alarm": 2,
+     "real_controls": 48,
+     "real_mean_lead": 3.63,
+     "by_person": {
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 3.04
+      },
+      "park": {
+       "caught": 2,
+       "falls": 9,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 3.11
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      }
+     },
+     "mock_caught_pct": 36.1,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.99
+    },
+    {
+     "threshold": 0.65,
+     "real_caught": 7,
+     "real_falls": 43,
+     "real_control_alarm": 1,
+     "real_controls": 48,
+     "real_mean_lead": 3.8,
+     "by_person": {
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.87
+      },
+      "park": {
+       "caught": 1,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 4.23
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      }
+     },
+     "mock_caught_pct": 35.2,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.92
+    },
+    {
+     "threshold": 0.675,
+     "real_caught": 7,
+     "real_falls": 43,
+     "real_control_alarm": 1,
+     "real_controls": 48,
+     "real_mean_lead": 3.65,
+     "by_person": {
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.7
+      },
+      "park": {
+       "caught": 1,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 3.73
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.29
+      }
+     },
+     "mock_caught_pct": 33.1,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.89
+    },
+    {
+     "threshold": 0.7,
+     "real_caught": 5,
+     "real_falls": 43,
+     "real_control_alarm": 1,
+     "real_controls": 48,
+     "real_mean_lead": 3.86,
+     "by_person": {
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "lee": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 3.05
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.04
+      }
+     },
+     "mock_caught_pct": 31.2,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.85
+    },
+    {
+     "threshold": 0.725,
+     "real_caught": 4,
+     "real_falls": 43,
+     "real_control_alarm": 1,
+     "real_controls": 48,
+     "real_mean_lead": 3.12,
+     "by_person": {
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "lee": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.8
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "vic": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 5.73
+      }
+     },
+     "mock_caught_pct": 30.9,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.78
+    },
+    {
+     "threshold": 0.75,
+     "real_caught": 3,
+     "real_falls": 43,
+     "real_control_alarm": 1,
+     "real_controls": 48,
+     "real_mean_lead": 3.21,
+     "by_person": {
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "lee": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.76
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "vic": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 5.73
+      }
+     },
+     "mock_caught_pct": 30.3,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.7
+    },
+    {
+     "threshold": 0.775,
+     "real_caught": 2,
+     "real_falls": 43,
+     "real_control_alarm": 0,
+     "real_controls": 48,
+     "real_mean_lead": 4.0,
+     "by_person": {
+      "kim": {
+       "caught": 0,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "lee": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.26
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "vic": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 5.73
+      }
+     },
+     "mock_caught_pct": 29.1,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.66
+    },
+    {
+     "threshold": 0.8,
+     "real_caught": 1,
+     "real_falls": 43,
+     "real_control_alarm": 0,
+     "real_controls": 48,
+     "real_mean_lead": 2.26,
+     "by_person": {
+      "kim": {
+       "caught": 0,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "lee": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.26
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "vic": {
+       "caught": 0,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      }
+     },
+     "mock_caught_pct": 28.0,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.6
+    }
+   ]
+  },
+  "14 inputs (no stride variation)": {
+   "validation_threshold_2_per_h": 0.47,
+   "at_0.50": {
+    "threshold": 0.5,
+    "real_caught": 17,
+    "real_falls": 43,
+    "real_control_alarm": 10,
+    "real_controls": 48,
+    "real_mean_lead": 4.22,
+    "by_person": {
+     "kim": {
+      "caught": 4,
+      "falls": 12,
+      "control_alarm": 0,
+      "controls": 12,
+      "mean_lead": 1.82
+     },
+     "lee": {
+      "caught": 5,
+      "falls": 11,
+      "control_alarm": 0,
+      "controls": 12,
+      "mean_lead": 2.19
+     },
+     "park": {
+      "caught": 3,
+      "falls": 9,
+      "control_alarm": 5,
+      "controls": 12,
+      "mean_lead": 7.56
+     },
+     "vic": {
+      "caught": 5,
+      "falls": 11,
+      "control_alarm": 5,
+      "controls": 12,
+      "mean_lead": 6.16
+     }
+    },
+    "mock_caught_pct": 44.7,
+    "mock_false_alarms_per_h": 1.71,
+    "mock_mean_lead": 2.3
+   },
+   "best_with_controls_le_25pct": {
+    "threshold": 0.5,
+    "real_caught": 17,
+    "real_falls": 43,
+    "real_control_alarm": 10,
+    "real_controls": 48,
+    "real_mean_lead": 4.22,
+    "by_person": {
+     "kim": {
+      "caught": 4,
+      "falls": 12,
+      "control_alarm": 0,
+      "controls": 12,
+      "mean_lead": 1.82
+     },
+     "lee": {
+      "caught": 5,
+      "falls": 11,
+      "control_alarm": 0,
+      "controls": 12,
+      "mean_lead": 2.19
+     },
+     "park": {
+      "caught": 3,
+      "falls": 9,
+      "control_alarm": 5,
+      "controls": 12,
+      "mean_lead": 7.56
+     },
+     "vic": {
+      "caught": 5,
+      "falls": 11,
+      "control_alarm": 5,
+      "controls": 12,
+      "mean_lead": 6.16
+     }
+    },
+    "mock_caught_pct": 44.7,
+    "mock_false_alarms_per_h": 1.71,
+    "mock_mean_lead": 2.3
+   },
+   "rows": [
+    {
+     "threshold": 0.2,
+     "real_caught": 40,
+     "real_falls": 43,
+     "real_control_alarm": 42,
+     "real_controls": 48,
+     "real_mean_lead": 7.72,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 4.34
+      },
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 6.93
+      },
+      "park": {
+       "caught": 8,
+       "falls": 9,
+       "control_alarm": 12,
+       "controls": 12,
+       "mean_lead": 9.56
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 12,
+       "controls": 12,
+       "mean_lead": 10.85
+      }
+     },
+     "mock_caught_pct": 73.9,
+     "mock_false_alarms_per_h": 40.78,
+     "mock_mean_lead": 4.5
+    },
+    {
+     "threshold": 0.225,
+     "real_caught": 39,
+     "real_falls": 43,
+     "real_control_alarm": 42,
+     "real_controls": 48,
+     "real_mean_lead": 7.18,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 4.2
+      },
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 5.98
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 12,
+       "controls": 12,
+       "mean_lead": 8.86
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 12,
+       "controls": 12,
+       "mean_lead": 10.6
+      }
+     },
+     "mock_caught_pct": 71.1,
+     "mock_false_alarms_per_h": 31.84,
+     "mock_mean_lead": 4.16
+    },
+    {
+     "threshold": 0.25,
+     "real_caught": 39,
+     "real_falls": 43,
+     "real_control_alarm": 40,
+     "real_controls": 48,
+     "real_mean_lead": 6.6,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 4.16
+      },
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 5.8
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 7.07
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 12,
+       "controls": 12,
+       "mean_lead": 9.85
+      }
+     },
+     "mock_caught_pct": 69.4,
+     "mock_false_alarms_per_h": 26.82,
+     "mock_mean_lead": 3.99
+    },
+    {
+     "threshold": 0.275,
+     "real_caught": 39,
+     "real_falls": 43,
+     "real_control_alarm": 37,
+     "real_controls": 48,
+     "real_mean_lead": 6.49,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 3.97
+      },
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 7,
+       "controls": 12,
+       "mean_lead": 5.61
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 7.0
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 11,
+       "controls": 12,
+       "mean_lead": 9.85
+      }
+     },
+     "mock_caught_pct": 66.9,
+     "mock_false_alarms_per_h": 22.17,
+     "mock_mean_lead": 3.83
+    },
+    {
+     "threshold": 0.3,
+     "real_caught": 39,
+     "real_falls": 43,
+     "real_control_alarm": 31,
+     "real_controls": 48,
+     "real_mean_lead": 6.01,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 3.38
+      },
+      "lee": {
+       "caught": 11,
+       "falls": 11,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 4.93
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 7.0
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 9.4
+      }
+     },
+     "mock_caught_pct": 64.8,
+     "mock_false_alarms_per_h": 17.76,
+     "mock_mean_lead": 3.61
+    },
+    {
+     "threshold": 0.325,
+     "real_caught": 38,
+     "real_falls": 43,
+     "real_control_alarm": 29,
+     "real_controls": 48,
+     "real_mean_lead": 5.6,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 3.25
+      },
+      "lee": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 4.22
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 6.43
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 10,
+       "controls": 12,
+       "mean_lead": 9.0
+      }
+     },
+     "mock_caught_pct": 62.3,
+     "mock_false_alarms_per_h": 13.59,
+     "mock_mean_lead": 3.49
+    },
+    {
+     "threshold": 0.35,
+     "real_caught": 38,
+     "real_falls": 43,
+     "real_control_alarm": 26,
+     "real_controls": 48,
+     "real_mean_lead": 5.18,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 3.11
+      },
+      "lee": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 3.57
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 6.43
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 8.2
+      }
+     },
+     "mock_caught_pct": 60.9,
+     "mock_false_alarms_per_h": 10.53,
+     "mock_mean_lead": 3.29
+    },
+    {
+     "threshold": 0.375,
+     "real_caught": 38,
+     "real_falls": 43,
+     "real_control_alarm": 25,
+     "real_controls": 48,
+     "real_mean_lead": 4.72,
+     "by_person": {
+      "kim": {
+       "caught": 11,
+       "falls": 12,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 2.43
+      },
+      "lee": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 3.12
+      },
+      "park": {
+       "caught": 7,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 6.36
+      },
+      "vic": {
+       "caught": 10,
+       "falls": 11,
+       "control_alarm": 9,
+       "controls": 12,
+       "mean_lead": 7.7
+      }
+     },
+     "mock_caught_pct": 59.2,
+     "mock_false_alarms_per_h": 8.14,
+     "mock_mean_lead": 3.18
+    },
+    {
+     "threshold": 0.4,
+     "real_caught": 33,
+     "real_falls": 43,
+     "real_control_alarm": 22,
+     "real_controls": 48,
+     "real_mean_lead": 4.61,
+     "by_person": {
+      "kim": {
+       "caught": 10,
+       "falls": 12,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 2.25
+      },
+      "lee": {
+       "caught": 8,
+       "falls": 11,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 2.91
+      },
+      "park": {
+       "caught": 6,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 5.83
+      },
+      "vic": {
+       "caught": 9,
+       "falls": 11,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 7.92
+      }
+     },
+     "mock_caught_pct": 57.3,
+     "mock_false_alarms_per_h": 6.31,
+     "mock_mean_lead": 3.01
+    },
+    {
+     "threshold": 0.425,
+     "real_caught": 28,
+     "real_falls": 43,
+     "real_control_alarm": 19,
+     "real_controls": 48,
+     "real_mean_lead": 4.83,
+     "by_person": {
+      "kim": {
+       "caught": 9,
+       "falls": 12,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 2.23
+      },
+      "lee": {
+       "caught": 7,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 2.95
+      },
+      "park": {
+       "caught": 4,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 5.98
+      },
+      "vic": {
+       "caught": 8,
+       "falls": 11,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 8.84
+      }
+     },
+     "mock_caught_pct": 54.4,
+     "mock_false_alarms_per_h": 4.65,
+     "mock_mean_lead": 2.91
+    },
+    {
+     "threshold": 0.45,
+     "real_caught": 24,
+     "real_falls": 43,
+     "real_control_alarm": 18,
+     "real_controls": 48,
+     "real_mean_lead": 5.04,
+     "by_person": {
+      "kim": {
+       "caught": 7,
+       "falls": 12,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 2.14
+      },
+      "lee": {
+       "caught": 6,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 2.84
+      },
+      "park": {
+       "caught": 3,
+       "falls": 9,
+       "control_alarm": 8,
+       "controls": 12,
+       "mean_lead": 7.89
+      },
+      "vic": {
+       "caught": 8,
+       "falls": 11,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 8.15
+      }
+     },
+     "mock_caught_pct": 51.6,
+     "mock_false_alarms_per_h": 3.43,
+     "mock_mean_lead": 2.76
+    },
+    {
+     "threshold": 0.475,
+     "real_caught": 22,
+     "real_falls": 43,
+     "real_control_alarm": 14,
+     "real_controls": 48,
+     "real_mean_lead": 4.51,
+     "by_person": {
+      "kim": {
+       "caught": 7,
+       "falls": 12,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 2.07
+      },
+      "lee": {
+       "caught": 5,
+       "falls": 11,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 2.29
+      },
+      "park": {
+       "caught": 3,
+       "falls": 9,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 7.56
+      },
+      "vic": {
+       "caught": 7,
+       "falls": 11,
+       "control_alarm": 6,
+       "controls": 12,
+       "mean_lead": 7.23
+      }
+     },
+     "mock_caught_pct": 48.1,
+     "mock_false_alarms_per_h": 2.39,
+     "mock_mean_lead": 2.54
+    },
+    {
+     "threshold": 0.5,
+     "real_caught": 17,
+     "real_falls": 43,
+     "real_control_alarm": 10,
+     "real_controls": 48,
+     "real_mean_lead": 4.22,
+     "by_person": {
+      "kim": {
+       "caught": 4,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.82
+      },
+      "lee": {
+       "caught": 5,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.19
+      },
+      "park": {
+       "caught": 3,
+       "falls": 9,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 7.56
+      },
+      "vic": {
+       "caught": 5,
+       "falls": 11,
+       "control_alarm": 5,
+       "controls": 12,
+       "mean_lead": 6.16
+      }
+     },
+     "mock_caught_pct": 44.7,
+     "mock_false_alarms_per_h": 1.71,
+     "mock_mean_lead": 2.3
+    },
+    {
+     "threshold": 0.525,
+     "real_caught": 12,
+     "real_falls": 43,
+     "real_control_alarm": 7,
+     "real_controls": 48,
+     "real_mean_lead": 4.52,
+     "by_person": {
+      "kim": {
+       "caught": 3,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.15
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 3.2
+      },
+      "park": {
+       "caught": 3,
+       "falls": 9,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 7.56
+      },
+      "vic": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 5.17
+      }
+     },
+     "mock_caught_pct": 42.0,
+     "mock_false_alarms_per_h": 1.04,
+     "mock_mean_lead": 2.21
+    },
+    {
+     "threshold": 0.55,
+     "real_caught": 10,
+     "real_falls": 43,
+     "real_control_alarm": 6,
+     "real_controls": 48,
+     "real_mean_lead": 4.7,
+     "by_person": {
+      "kim": {
+       "caught": 2,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.69
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 3.2
+      },
+      "park": {
+       "caught": 3,
+       "falls": 9,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 7.56
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 5.65
+      }
+     },
+     "mock_caught_pct": 40.0,
+     "mock_false_alarms_per_h": 0.73,
+     "mock_mean_lead": 2.11
+    },
+    {
+     "threshold": 0.575,
+     "real_caught": 9,
+     "real_falls": 43,
+     "real_control_alarm": 4,
+     "real_controls": 48,
+     "real_mean_lead": 4.97,
+     "by_person": {
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 3.2
+      },
+      "park": {
+       "caught": 3,
+       "falls": 9,
+       "control_alarm": 4,
+       "controls": 12,
+       "mean_lead": 7.56
+      },
+      "vic": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 5.65
+      }
+     },
+     "mock_caught_pct": 37.2,
+     "mock_false_alarms_per_h": 0.43,
+     "mock_mean_lead": 2.07
+    },
+    {
+     "threshold": 0.6,
+     "real_caught": 8,
+     "real_falls": 43,
+     "real_control_alarm": 3,
+     "real_controls": 48,
+     "real_mean_lead": 4.85,
+     "by_person": {
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 3.04
+      },
+      "park": {
+       "caught": 3,
+       "falls": 9,
+       "control_alarm": 3,
+       "controls": 12,
+       "mean_lead": 7.22
+      },
+      "vic": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.86
+      }
+     },
+     "mock_caught_pct": 35.6,
+     "mock_false_alarms_per_h": 0.24,
+     "mock_mean_lead": 1.98
+    },
+    {
+     "threshold": 0.625,
+     "real_caught": 7,
+     "real_falls": 43,
+     "real_control_alarm": 2,
+     "real_controls": 48,
+     "real_mean_lead": 3.33,
+     "by_person": {
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 3.04
+      },
+      "park": {
+       "caught": 2,
+       "falls": 9,
+       "control_alarm": 2,
+       "controls": 12,
+       "mean_lead": 3.11
+      },
+      "vic": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.86
+      }
+     },
+     "mock_caught_pct": 34.5,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.94
+    },
+    {
+     "threshold": 0.65,
+     "real_caught": 7,
+     "real_falls": 43,
+     "real_control_alarm": 1,
+     "real_controls": 48,
+     "real_mean_lead": 3.26,
+     "by_person": {
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.87
+      },
+      "park": {
+       "caught": 2,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 3.11
+      },
+      "vic": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.86
+      }
+     },
+     "mock_caught_pct": 32.5,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.93
+    },
+    {
+     "threshold": 0.675,
+     "real_caught": 6,
+     "real_falls": 43,
+     "real_control_alarm": 1,
+     "real_controls": 48,
+     "real_mean_lead": 3.47,
+     "by_person": {
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.87
+      },
+      "park": {
+       "caught": 1,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 4.23
+      },
+      "vic": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.86
+      }
+     },
+     "mock_caught_pct": 30.9,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.86
+    },
+    {
+     "threshold": 0.7,
+     "real_caught": 6,
+     "real_falls": 43,
+     "real_control_alarm": 1,
+     "real_controls": 48,
+     "real_mean_lead": 3.39,
+     "by_person": {
+      "kim": {
+       "caught": 1,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 1.15
+      },
+      "lee": {
+       "caught": 3,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.7
+      },
+      "park": {
+       "caught": 1,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 4.23
+      },
+      "vic": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 6.86
+      }
+     },
+     "mock_caught_pct": 30.3,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.81
+    },
+    {
+     "threshold": 0.725,
+     "real_caught": 3,
+     "real_falls": 43,
+     "real_control_alarm": 1,
+     "real_controls": 48,
+     "real_mean_lead": 3.28,
+     "by_person": {
+      "kim": {
+       "caught": 0,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "lee": {
+       "caught": 2,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.8
+      },
+      "park": {
+       "caught": 1,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": 4.23
+      },
+      "vic": {
+       "caught": 0,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      }
+     },
+     "mock_caught_pct": 29.5,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.76
+    },
+    {
+     "threshold": 0.75,
+     "real_caught": 1,
+     "real_falls": 43,
+     "real_control_alarm": 1,
+     "real_controls": 48,
+     "real_mean_lead": 2.76,
+     "by_person": {
+      "kim": {
+       "caught": 0,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "lee": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.76
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 1,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "vic": {
+       "caught": 0,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      }
+     },
+     "mock_caught_pct": 28.3,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.66
+    },
+    {
+     "threshold": 0.775,
+     "real_caught": 1,
+     "real_falls": 43,
+     "real_control_alarm": 0,
+     "real_controls": 48,
+     "real_mean_lead": 2.76,
+     "by_person": {
+      "kim": {
+       "caught": 0,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "lee": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.76
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "vic": {
+       "caught": 0,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      }
+     },
+     "mock_caught_pct": 27.2,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.6
+    },
+    {
+     "threshold": 0.8,
+     "real_caught": 1,
+     "real_falls": 43,
+     "real_control_alarm": 0,
+     "real_controls": 48,
+     "real_mean_lead": 2.76,
+     "by_person": {
+      "kim": {
+       "caught": 0,
+       "falls": 12,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "lee": {
+       "caught": 1,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": 2.76
+      },
+      "park": {
+       "caught": 0,
+       "falls": 9,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      },
+      "vic": {
+       "caught": 0,
+       "falls": 11,
+       "control_alarm": 0,
+       "controls": 12,
+       "mean_lead": null
+      }
+     },
+     "mock_caught_pct": 26.1,
+     "mock_false_alarms_per_h": 0.0,
+     "mock_mean_lead": 1.55
+    }
+   ]
+  }
+ }
+}

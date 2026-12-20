@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>원본 점 vs 트래커 — 레이더 데이터 전처리 설명</title>
+<style>
+.viz-root{
+  color-scheme:light;
+  --bg:#f7f7f5; --surface-1:#ffffff; --border:#e3e3e0; --grid:#ececea;
+  --text-primary:#191919; --text-secondary:#666666; --text-muted:#8a8a8a;
+  --track:#257de0; --pc:#f47230; --pt:#9a9a9a;
+  --normal:#00b894; --stumble:#ec4647;
+  --div-neg:#257de0; --div-mid:#d9d9d9; --div-pos:#ec4647;
+  --band:#f2f2ef;
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])) .viz-root{
+    color-scheme:dark;
+    --bg:#121212; --surface-1:#191919; --border:#2e2e2e; --grid:#262626;
+    --text-primary:#efefef; --text-secondary:#9c9c9c; --text-muted:#7a7a7a;
+    --track:#338ced; --pc:#e76624; --pt:#8a8a8a;
+    --normal:#00a888; --stumble:#eb6263;
+    --div-neg:#338ced; --div-mid:#4a4a4a; --div-pos:#eb6263;
+    --band:#202020;
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body.viz-root{background:var(--bg);color:var(--text-primary);
+  font-family:"Pretendard","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;line-height:1.6;font-size:16px}
+main{max-width:980px;margin:0 auto;padding:40px 20px 80px}
+h1{font-size:28px;line-height:1.3;margin:0 0 8px;letter-spacing:-.01em}
+h2{font-size:20px;margin:0 0 4px}
+.lead{color:var(--text-secondary);margin:0 0 28px;max-width:720px}
+section{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:24px;margin:0 0 20px}
+.step{font-size:13px;color:var(--text-secondary);font-weight:600;margin-bottom:2px}
+p{margin:8px 0}
+.muted{color:var(--text-secondary)}
+.small{font-size:13px}
+.row{display:flex;gap:16px;flex-wrap:wrap}
+.col{flex:1 1 300px;min-width:0}
+canvas{width:100%;display:block;background:var(--surface-1);border:1px solid var(--border);border-radius:8px}
+.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:12px 0}
+button{font:inherit;font-size:14px;padding:6px 14px;border-radius:8px;border:1px solid var(--border);background:var(--surface-1);color:var(--text-primary);cursor:pointer}
+button[aria-pressed="true"]{background:var(--text-primary);color:var(--surface-1)}
+input[type=range]{flex:1;min-width:160px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--text-secondary);margin:6px 0}
+.sw{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:middle;margin-right:6px}
+.swl{display:inline-block;width:16px;height:2px;vertical-align:middle;margin-right:6px}
+.readout{font-variant-numeric:tabular-nums;font-size:14px;background:var(--band);border-radius:8px;padding:10px 12px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}
+.tile{border:1px solid var(--border);border-radius:10px;padding:14px}
+.tile .k{font-size:13px;color:var(--text-secondary)}
+.tile .v{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}
+.tile .v small{font-size:14px;font-weight:500;color:var(--text-secondary)}
+.callout{border-left:3px solid var(--text-primary);padding:6px 12px;margin:12px 0;background:var(--band);border-radius:0 8px 8px 0}
+svg text{fill:var(--text-secondary);font-size:12px;font-family:inherit}
+.tip{position:fixed;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:8px;padding:6px 10px;font-size:13px;box-shadow:0 2px 8px rgba(0,0,0,.12);display:none;z-index:9;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;font-size:14px;width:100%}
+th,td{border-bottom:1px solid var(--border);padding:6px 8px;text-align:left}
+th{color:var(--text-secondary);font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+details summary{cursor:pointer;color:var(--text-secondary);font-size:14px;margin-top:8px}
+ol.flow{padding-left:20px;margin:8px 0}
+ol.flow li{margin:4px 0}
+</style>
+</head>
+<body class="viz-root">
+<main>
+<h1>원본 점으로 만든 중심은 왜 트래커보다 2배 더 흔들릴까</h1>
+<p class="lead">s02 학생의 실제 녹화(2026-12-11, 정상 걷기 시도)를 그대로 재생합니다. 레이더가 한 사람에게서 받은 점들, 그 점들로 직접 계산한 중심, 레이더 트래커가 내준 위치를 나란히 놓고 봅니다. 마지막 단계에서는 비틀 구간과 평소 걷기 구간을 어떻게 나눴는지 보여 줍니다.</p>
+
+<section>
+  <div class="step">먼저 용어 두 개</div>
+  <h2>트래커 값과 원본 점</h2>
+  <div class="row">
+    <div class="col">
+      <p><span class="sw" style="background:var(--pt)"></span><b>원본 점</b> — 레이더가 한 프레임(0.064초)마다 사람 몸에서 받은 반사점입니다. 이 녹화에서는 한 사람당 프레임마다 <b id="ptsMed">50</b>개 정도입니다. 점마다 위치와 <b>도플러</b>(레이더 쪽으로 다가오거나 멀어지는 속도)가 있습니다.</p>
+      <p><span class="sw" style="background:var(--pc)"></span><b>점 중심</b> — 그 점들의 평균 위치입니다. 신호가 센 점에 가중치를 더 줬습니다. 이번 분석에서 새로 계산한 값입니다.</p>
+    </div>
+    <div class="col">
+      <p><span class="sw" style="background:var(--track)"></span><b>트래커 값</b> — 레이더 칩 안의 추적기가 같은 점들을 받아 <b>칼만 필터</b>로 정리한 위치입니다. "사람은 갑자기 순간이동하지 않는다"는 가정으로, 이전 위치와 속도로 예측한 값과 새 측정을 섞어 튀는 값을 눌러 줍니다. 지금 낙상 예측 모델은 이 값을 씁니다.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="step">1단계 · 재생해 보기</div>
+  <h2>레이더가 본 한 사람, 프레임 단위로</h2>
+  <p class="muted small">회색 점 = 그 프레임에 이 사람에게 붙은 원본 점. 꼬리 = 최근 1.5초 동안 지나온 길. 점 중심(주황)의 꼬리가 트래커(파랑)보다 들쭉날쭉한 것을 보세요.</p>
+  <div class="legend">
+    <span><span class="sw" style="background:var(--pt)"></span>원본 점</span>
+    <span><span class="sw" style="background:var(--pc)"></span>점 중심 (직접 계산)</span>
+    <span><span class="sw" style="background:var(--track)"></span>트래커 위치 (칼만 필터)</span>
+    <span id="dopLegend" style="display:none"><span class="sw" style="background:var(--div-neg)"></span>위로/다가옴 <span class="sw" style="background:var(--div-mid);margin-left:8px"></span>정지 <span class="sw" style="background:var(--div-pos);margin-left:8px"></span>아래로/멀어짐</span>
+  </div>
+  <div class="row">
+    <div class="col"><div class="small muted">위에서 본 모습 (사람 중심으로 확대)</div><canvas id="top" height="380"></canvas></div>
+    <div class="col"><div class="small muted">옆에서 본 모습 (진행 방향 기준, 높이 m)</div><canvas id="side" height="380"></canvas></div>
+  </div>
+  <div class="controls">
+    <button id="play" aria-pressed="false">▶ 재생</button>
+    <button id="slow" aria-pressed="false">느리게 (¼배속)</button>
+    <button id="dop" aria-pressed="false">점 색: 도플러</button>
+    <input id="scrub" type="range" min="0" max="0" value="0" aria-label="프레임 선택">
+  </div>
+  <div class="readout" id="readout"></div>
+</section>
+
+<section>
+  <div class="step">2단계 · 원인</div>
+  <h2>왜 점 중심이 튀나: 매번 다른 부위가 잡힌다</h2>
+  <p>레이더는 몸 전체를 고르게 보지 않습니다. 어느 프레임엔 머리·어깨에서 반사가 많이 오고, 다음 프레임엔 다리 쪽이 많이 옵니다. 팔을 흔들면 팔 쪽 점이 늘었다 줄었다 합니다. 점 중심은 <b>그 프레임에 잡힌 점들의 평균</b>이라서, 사람이 그대로여도 어느 부위가 잡혔는지에 따라 위치가 몇 cm씩 움직입니다.</p>
+  <div class="small muted">아래 막대 = 프레임마다 높이대별 점 개수 (머리·어깨 1.3 m 이상 / 몸통 0.6–1.3 m / 다리 0.6 m 미만). 선 = 점 중심 높이와 트래커 높이.</div>
+  <svg id="bands" width="100%" height="260" role="img" aria-label="프레임별 높이대 점 개수와 중심 높이"></svg>
+  <div class="callout">점 구성이 바뀔 때마다 주황선(점 중심 높이)이 함께 출렁이지만, 파란선(트래커)은 훨씬 완만합니다. 트래커는 "이전 프레임 위치 + 속도"로 예측한 값을 섞기 때문에, 한 프레임의 점 구성 변화에 덜 끌려갑니다.</div>
+</section>
+
+<section>
+  <div class="step">3단계 · 좌우 흔들림을 어떻게 쟀나</div>
+  <h2>경로에서 옆으로 벗어난 거리</h2>
+  <ol class="flow">
+    <li>위치를 1.5초 이동평균으로 부드럽게 만들어 "진행 경로"를 만듭니다. 1.5초 = 약 23프레임 = 걸음 약 3번이라 걸음 하나하나의 흔들림은 지워지고 진행 방향만 남습니다.</li>
+    <li>매 프레임 실제 위치가 그 경로에서 <b>진행 방향의 직각(좌우)</b>으로 얼마나 벗어났는지 잽니다. 왼쪽이 +, 오른쪽이 −입니다.</li>
+    <li>그 값의 표준편차를 "좌우 흔들림"이라고 불렀습니다.</li>
+  </ol>
+  <div class="tiles">
+    <div class="tile"><div class="k">좌우 흔들림 · 트래커</div><div class="v" style="color:var(--text-primary)"><span id="swTr"></span> <small>cm</small></div></div>
+    <div class="tile"><div class="k">좌우 흔들림 · 점 중심</div><div class="v"><span id="swPt"></span> <small>cm</small></div></div>
+  </div>
+  <div class="legend"><span><span class="swl" style="background:var(--track)"></span>트래커</span><span><span class="swl" style="background:var(--pc)"></span>점 중심</span></div>
+  <svg id="sway" width="100%" height="240" role="img" aria-label="시간에 따른 좌우 흔들림"></svg>
+  <p class="small muted">같은 사람, 같은 걸음인데 점 중심의 선이 위아래로 훨씬 크게 튑니다. 사람의 실제 흔들림이 커서가 아니라, 2단계의 "잡힌 부위가 바뀌는" 효과가 더해졌기 때문입니다. 1단계에서 재생 중인 위치는 세로선으로 표시됩니다.</p>
+</section>
+
+<section>
+  <div class="step">4단계 · 프레임 사이 위치 변화</div>
+  <h2>0.064초 동안 얼마나 움직였다고 나오나</h2>
+  <p>걷는 속도가 약 1 m/s이니 한 프레임(0.064초)에 실제로는 6 cm쯤 움직입니다. 트래커는 그에 가깝게 나오지만, 점 중심은 두 배쯤 나옵니다. 남는 만큼이 "점 구성이 바뀌어서 생긴 가짜 움직임"입니다.</p>
+  <div class="tiles">
+    <div class="tile"><div class="k">프레임 사이 이동 (중앙값) · 트래커</div><div class="v"><span id="jTr"></span> <small>cm</small></div></div>
+    <div class="tile"><div class="k">프레임 사이 이동 (중앙값) · 점 중심</div><div class="v"><span id="jPc"></span> <small>cm</small></div></div>
+  </div>
+  <svg id="hist" width="100%" height="300" role="img" aria-label="프레임 사이 이동 거리 분포"></svg>
+</section>
+
+<section>
+  <div class="step">5단계 · 점 퍼짐과 도플러</div>
+  <h2>점은 몸 전체에 퍼져 있고, 도플러도 이미 제각각이다</h2>
+  <div class="tiles">
+    <div class="tile"><div class="k">점이 퍼진 정도 · 수평</div><div class="v">22.9 <small>cm</small></div><div class="small muted">어깨너비 정도</div></div>
+    <div class="tile"><div class="k">점이 퍼진 정도 · 위아래</div><div class="v">64.7 <small>cm</small></div><div class="small muted">발부터 머리까지 걸쳐 있음</div></div>
+    <div class="tile"><div class="k">도플러 퍼짐 (점들 사이)</div><div class="v">0.16 <small>m/s</small></div><div class="small muted">팔·다리·몸통 속도 차이</div></div>
+    <div class="tile"><div class="k">도플러 잔차</div><div class="v">0.22 <small>m/s</small></div><div class="small muted">걷는 속도 0.99 m/s 대비</div></div>
+  </div>
+  <p><b>도플러 잔차</b>는 각 점의 도플러에서 "몸통이 걸어가서 생기는 몫"을 뺀 값입니다. 몸통 몫은 트래커 속도를 레이더→점 방향으로 투영해서 구했습니다. 남는 값은 팔다리나 몸의 작은 움직임입니다.</p>
+  <div class="callout">정상 걷기에서도 이미 잔차가 평균 0.22 m/s입니다. 팔다리가 원래 크게 움직이기 때문입니다. 작은 비틀거림이 이 위에 더하는 변화는 이보다 작아서 묻혔습니다. 1단계에서 <b>점 색: 도플러</b>를 누르면 한 사람 안에서도 점마다 속도가 제각각인 것을 볼 수 있습니다.</div>
+</section>
+
+<section>
+  <div class="step">6단계 · 비교 구간 나누기</div>
+  <h2>비틀 구간과 평소 걷기 구간</h2>
+  <p>s02의 비틀거림 시도(2번)입니다. 녹화 지시에 따라 걷다가 <b id="warnT"></b>초에 "비틀" 음성 지시가 나왔고, <b id="dropT"></b>초에 주저앉기 시작했습니다.</p>
+  <div class="legend">
+    <span><span class="sw" style="background:var(--normal)"></span>평소 걷기 구간: 지시 전 8초</span>
+    <span><span class="sw" style="background:var(--stumble)"></span>비틀 구간: 지시 1초 후 ~ 주저앉기 0.3초 전</span>
+  </div>
+  <svg id="seg" width="100%" height="330" role="img" aria-label="비틀거림 시도의 구간 나누기"></svg>
+  <div class="controls"><span class="small muted">3초 창 끝 시각</span><input id="win" type="range" min="3" max="49" step="0.5" value="20" aria-label="3초 창 위치"><span id="winLab" class="small"></span></div>
+  <ol class="flow">
+    <li><b>3초 창</b>: 0.5초마다 "최근 3초"를 묶어 값 하나를 계산합니다. 창은 0.5초씩 밀리므로 서로 겹칩니다.</li>
+    <li>창 전체가 초록 구간 안에 들어가면 <b>평소 걷기</b>, 빨강 구간 안에 들어가면 <b>비틀</b>로 셉니다. 걸쳐 있으면 버립니다.</li>
+    <li>지시 직후 1초는 버립니다. 사람이 음성을 듣고 반응하는 시간입니다. 주저앉기 직전 0.3초도 버립니다. 이미 넘어지기 시작한 움직임이 섞이지 않게 하려는 것입니다.</li>
+    <li>정상 걷기 시도는 시작 8초 이후 전체를 평소 걷기로 씁니다. 처음 몇 초는 출발하며 속도를 올리는 구간이라 뺐습니다.</li>
+  </ol>
+  <div class="tiles">
+    <div class="tile"><div class="k">비틀 구간 창 (8명 전체)</div><div class="v" style="color:var(--text-primary)">403 <small>개</small></div></div>
+    <div class="tile"><div class="k">평소 걷기 구간 창 (8명 전체)</div><div class="v">1,182 <small>개</small></div></div>
+  </div>
+  <p class="small muted">이 두 묶음에서 값마다 "비틀 창이 평소 창보다 큰가"를 AUC로 쟀습니다. 0.5 = 구별 안 됨. 트래커 속도 변동 0.81이 가장 좋았고, 원본 점·도플러 값은 0.35–0.58이었습니다.</p>
+</section>
+
+<details><summary>표로 보기 — 이 페이지의 수치</summary>
+<table>
+<tr><th>항목 (s02 정상 걷기, 8초 이후)</th><th class="n">트래커</th><th class="n">점 중심</th></tr>
+<tr><td>좌우 흔들림 표준편차</td><td class="n">6.0 cm</td><td class="n">10.1 cm</td></tr>
+<tr><td>프레임 사이 이동 중앙값</td><td class="n">5.0 cm</td><td class="n">10.3 cm</td></tr>
+<tr><td>점 퍼짐 수평 / 위아래</td><td class="n" colspan="2">22.9 cm / 64.7 cm</td></tr>
+<tr><td>도플러 퍼짐 / 잔차 / 걷는 속도</td><td class="n" colspan="2">0.16 / 0.22 / 0.99 m/s</td></tr>
+<tr><td>프레임 간격 / 사람당 점 수(중앙값, 8초 이후)</td><td class="n" colspan="2">0.064 초 / 54 개</td></tr>
+</table>
+<p class="small muted">데이터: TEST_20261211_134050 (s02) raw.bin. 계산: raw_points_doppler.py, 내보내기: explainer/export_data.py.</p>
+</details>
+</main>
+<div class="tip" id="tip"></div>
+<script src="data.js"></script>
+<script>
+const D = window.DATA, W = D.walk, F = W.frames;
+const css = n => getComputedStyle(document.body).getPropertyValue(n).trim();
+const $ = id => document.getElementById(id);
+const tip = $('tip');
+function showTip(e, html){ tip.innerHTML = html; tip.style.display='block';
+  const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8); tip.style.left = x+'px'; tip.style.top = (e.clientY + 14)+'px'; }
+function hideTip(){ tip.style.display='none'; }
+
+$('ptsMed').textContent = W.stats.pts_med.toFixed(0);
+$('swTr').textContent = W.stats.sway_tr.toFixed(1); $('swPt').textContent = W.stats.sway_pt.toFixed(1);
+$('jTr').textContent = W.stats.jump_tr.toFixed(1); $('jPc').textContent = W.stats.jump_pc.toFixed(1);
+
+/* ---------- 1. player ---------- */
+const topC = $("top"), side = $("side");
+let xs=[], ys=[];
+F.forEach(f=>{ xs.push(f.tr[0]); ys.push(f.tr[1]); });
+const q = (a,p)=>{ const s=[...a].sort((x,y)=>x-y); return s[Math.floor(p*(s.length-1))]; };
+const bx=[Math.min(...xs)-.5,Math.max(...xs)+.5], by=[Math.min(...ys)-.5,Math.max(...ys)+.5];
+function heading(i){ const a=F[Math.max(0,i-8)].tr, b=F[Math.min(F.length-1,i+8)].tr; let dx=b[0]-a[0], dy=b[1]-a[1]; const n=Math.hypot(dx,dy)||1; return [dx/n,dy/n]; }
+let idx=0, playing=false, rate=1, dopMode=false, last=null, clock=F[0].t;
+$('scrub').max = F.length-1;
+function fit(c){ const r=c.getBoundingClientRect(), dpr=devicePixelRatio||1; c.width=r.width*dpr; c.height=380*dpr; const g=c.getContext('2d'); g.setTransform(dpr,0,0,dpr,0,0); return [g,r.width,380]; }
+function dopColor(v){ const t=Math.max(-1,Math.min(1,v/0.6)); const mid=hex(css('--div-mid')), end=hex(t<0?css('--div-neg'):css('--div-pos')); const a=Math.abs(t); return `rgb(${mid.map((m,k)=>Math.round(m+(end[k]-m)*a)).join(',')})`; }
+function hex(h){ h=h.replace('#',''); return [0,2,4].map(i=>parseInt(h.slice(i,i+2),16)); }
+function drawPlayer(){
+  const f=F[idx];
+  // top view
+  let [g,w,h]=fit(topC); const pad=24;
+  const span=1.8, sc=Math.min(w,h)/span, cx=f.tr[0], cy=f.tr[1];
+  const X=x=>w/2+(x-cx)*sc, Y=y=>h/2-(y-cy)*sc;
+  g.strokeStyle=css('--grid'); g.lineWidth=1;
+  for(let v=Math.floor((cx-w/sc/2)*5)/5; v<=cx+w/sc/2; v+=.2){ g.beginPath(); g.moveTo(X(v),0); g.lineTo(X(v),h); g.stroke(); }
+  for(let v=Math.floor((cy-h/sc/2)*5)/5; v<=cy+h/sc/2; v+=.2){ g.beginPath(); g.moveTo(0,Y(v)); g.lineTo(w,Y(v)); g.stroke(); }
+  g.strokeStyle=css('--text-muted'); g.lineWidth=2; g.beginPath(); g.moveTo(14,h-22); g.lineTo(14+0.2*sc,h-22); g.stroke();
+  g.fillStyle=css('--text-muted'); g.font='11px sans-serif'; g.fillText('20 cm · 격자 20 cm · 사람을 따라 이동', 14, h-8);
+  f.p.forEach(p=>{ g.fillStyle = dopMode?dopColor(p[3]):css('--pt'); g.globalAlpha=dopMode?.9:.55; g.beginPath(); g.arc(X(p[0]),Y(p[1]),3,0,7); g.fill(); });
+  g.globalAlpha=1;
+  const tail = (key,col)=>{ g.strokeStyle=col; g.lineWidth=2; g.beginPath(); let s=false;
+    for(let j=idx; j>=0 && F[idx].t-F[j].t<=1.5; j--){ const v=F[j][key]; if(!v){continue;} s?g.lineTo(X(v[0]),Y(v[1])):g.moveTo(X(v[0]),Y(v[1])); s=true; } g.stroke(); };
+  tail('pc',css('--pc')); tail('tr',css('--track'));
+  const dot=(v,col)=>{ if(!v) return; g.fillStyle=col; g.strokeStyle=css('--surface-1'); g.lineWidth=2; g.beginPath(); g.arc(X(v[0]),Y(v[1]),6,0,7); g.fill(); g.stroke(); };
+  dot(f.pc,css('--pc')); dot(f.tr,css('--track'));
+  // side view: along heading
+  [g,w,h]=fit(side);
+  const hd=heading(idx), c=f.tr; const along=p=>(p[0]-c[0])*hd[0]+(p[1]-c[1])*hd[1];
+  const SX=a=>w/2+a*(w/2.6), SZ=z=>h-26-z*((h-46)/2.0);
+  g.strokeStyle=css('--grid'); for(let z=0; z<=2.0; z+=.5){ g.beginPath(); g.moveTo(0,SZ(z)); g.lineTo(w,SZ(z)); g.stroke(); g.fillStyle=css('--text-muted'); g.fillText(z.toFixed(1)+' m',6,SZ(z)-3); }
+  g.fillStyle=css('--band'); g.globalAlpha=.6; g.fillRect(0,SZ(2.0),w,SZ(1.3)-SZ(2.0)); g.fillRect(0,SZ(0.6),w,SZ(0)-SZ(0.6)); g.globalAlpha=1;
+  g.fillStyle=css('--text-muted'); g.fillText('머리·어깨',w-62,SZ(1.3)-6); g.fillText('몸통',w-62,SZ(0.9)); g.fillText('다리',w-62,SZ(0.6)+16);
+  f.p.forEach(p=>{ g.fillStyle = dopMode?dopColor(p[3]):css('--pt'); g.globalAlpha=dopMode?.9:.55; g.beginPath(); g.arc(SX(along(p)),SZ(p[2]),3,0,7); g.fill(); });
+  g.globalAlpha=1;
+  const hl=(z,a,col)=>{ g.strokeStyle=col; g.lineWidth=2; g.beginPath(); g.moveTo(SX(a)-30,SZ(z)); g.lineTo(SX(a)+30,SZ(z)); g.stroke(); g.fillStyle=col; g.beginPath(); g.arc(SX(a),SZ(z),5,0,7); g.fill(); };
+  if(f.pc) hl(f.pc[2],along(f.pc),css('--pc'));
+  hl(f.tr[2],0,css('--track'));
+  g.fillStyle=css('--text-muted'); g.fillText('← 뒤   진행 방향 →', w/2-50, h-6);
+  // readout
+  const n=f.p.length, hi=f.p.filter(p=>p[2]>=1.3).length, lo=f.p.filter(p=>p[2]<0.6).length;
+  const gap = f.pc ? Math.hypot(f.pc[0]-f.tr[0], f.pc[1]-f.tr[1])*100 : null;
+  $('readout').innerHTML = `<b>${f.t.toFixed(2)}초</b> · 점 <b>${n}</b>개 (머리·어깨 ${hi} / 몸통 ${n-hi-lo} / 다리 ${lo})` +
+    (f.pc?` · 점 중심 높이 <b>${f.pc[2].toFixed(2)} m</b> vs 트래커 <b>${f.tr[2].toFixed(2)} m</b> · 수평으로 둘 사이 <b>${gap.toFixed(1)} cm</b>`:' · 이 프레임은 이 사람에게 붙은 점이 없음');
+  $('scrub').value=idx; drawMarker();
+}
+function tick(ts){ if(!playing) return; if(last!=null){ clock += (ts-last)/1000*rate; while(idx<F.length-1 && F[idx+1].t<=clock) idx++; if(idx>=F.length-1){ idx=0; clock=F[0].t; } drawPlayer(); } last=ts; requestAnimationFrame(tick); }
+$('play').onclick=()=>{ playing=!playing; $('play').setAttribute('aria-pressed',playing); $('play').textContent=playing?'❚❚ 멈춤':'▶ 재생'; last=null; clock=F[idx].t; if(playing) requestAnimationFrame(tick); };
+$('slow').onclick=()=>{ rate = rate===1?.25:1; $('slow').setAttribute('aria-pressed',rate!==1); };
+$('dop').onclick=()=>{ dopMode=!dopMode; $('dop').setAttribute('aria-pressed',dopMode); $('dopLegend').style.display=dopMode?'':'none'; drawPlayer(); };
+$('scrub').oninput=e=>{ idx=+e.target.value; clock=F[idx].t; drawPlayer(); };
+
+/* ---------- svg helpers ---------- */
+const NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent){ const e=document.createElementNS(NS,tag); for(const k in attrs) e.setAttribute(k,attrs[k]); if(parent) parent.appendChild(e); return e; }
+function clear(s){ while(s.firstChild) s.removeChild(s.firstChild); }
+function axis(svg, x0,x1,y0,y1, xt, yt, X, Y, xfmt, yfmt, ylab){
+  yt.forEach(v=>{ el('line',{x1:x0,x2:x1,y1:Y(v),y2:Y(v),stroke:css('--grid')},svg); const t=el('text',{x:x0-6,y:Y(v)+4,'text-anchor':'end'},svg); t.textContent=yfmt(v); });
+  xt.forEach(v=>{ const t=el('text',{x:X(v),y:y1+16,'text-anchor':'middle'},svg); t.textContent=xfmt(v); });
+  if(ylab){ const t=el('text',{x:x0,y:y0-8},svg); t.textContent=ylab; }
+}
+
+/* ---------- 2. bands chart ---------- */
+function drawBands(){
+  const svg=$('bands'); clear(svg); const w=svg.getBoundingClientRect().width, h=260, L=44, R=12, T=20, B=26, mid=110;
+  const t0=F[0].t, t1=F[F.length-1].t, X=t=>L+(t-t0)/(t1-t0)*(w-L-R);
+  const maxN=q(F.map(f=>f.p.length),.97);
+  const Yn=n=>T+mid-(n/maxN)*mid;
+  axis(svg,L,w-R,T,T+mid,[],[0,Math.round(maxN/2),maxN],X,Yn,v=>v,v=>v,'점 개수');
+  const bw=Math.max(1,(w-L-R)/F.length-0.6);
+  const cols=[css('--text-secondary'),css('--pt'),css('--grid')];
+  F.forEach((f,i)=>{ const lo=f.p.filter(p=>p[2]<0.6).length, hi=f.p.filter(p=>p[2]>=1.3).length, md=f.p.length-lo-hi;
+    let y=T+mid; [[lo,'다리'],[md,'몸통'],[hi,'머리·어깨']].forEach(([n,lab],k)=>{ const hh=Math.min(n/maxN*mid, y-T); const r=el('rect',{x:X(f.t)-bw/2,y:y-hh,width:bw,height:hh,fill:[css('--text-muted'),css('--pt'),css('--text-primary')][k],opacity:[.35,.55,.75][k]},svg); y-=hh; });
+  });
+  const Ty=T+mid+30, Hz=h-B-Ty, Yz=z=>Ty+Hz-(z-0.3)/(1.8-0.3)*Hz;
+  axis(svg,L,w-R,Ty,Ty+Hz,[10,15,20,25].filter(v=>v>=t0&&v<=t1),[0.5,1.0,1.5],X,Yz,v=>v+'초',v=>v.toFixed(1)+' m','중심 높이');
+  const line=(key,col)=>{ let d=''; F.forEach(f=>{ const v=f[key]; if(!v) return; d+=(d?'L':'M')+X(f.t).toFixed(1)+','+Yz(Math.max(.3,Math.min(1.8,v[2]))).toFixed(1); }); el('path',{d,fill:'none',stroke:col,'stroke-width':2,'stroke-linejoin':'round'},svg); };
+  line('pc',css('--pc')); line('tr',css('--track'));
+  const lg=el('g',{},svg); [['다리',css('--text-muted'),.35],['몸통',css('--pt'),.55],['머리·어깨',css('--text-primary'),.75]].forEach(([n,c,o],k)=>{ el('rect',{x:L+80+k*90,y:2,width:10,height:10,fill:c,opacity:o},lg); const t=el('text',{x:L+94+k*90,y:11},lg); t.textContent=n; });
+  [['점 중심 높이',css('--pc')],['트래커 높이',css('--track')]].forEach(([n,c],k)=>{ el('line',{x1:L+370+k*110,x2:L+386+k*110,y1:7,y2:7,stroke:c,'stroke-width':2},lg); const t=el('text',{x:L+390+k*110,y:11},lg); t.textContent=n; });
+  const hit=el('rect',{x:L,y:T,width:w-L-R,height:h-T-B,fill:'transparent'},svg);
+  const cross=el('line',{y1:T,y2:h-B,stroke:css('--text-muted'),'stroke-dasharray':'3 3',visibility:'hidden'},svg);
+  hit.onmousemove=e=>{ const r=svg.getBoundingClientRect(), t=t0+(e.clientX-r.left-L)/(w-L-R)*(t1-t0); let i=F.findIndex(f=>f.t>=t); if(i<0) i=F.length-1; const f=F[i];
+    cross.setAttribute('x1',X(f.t)); cross.setAttribute('x2',X(f.t)); cross.setAttribute('visibility','visible');
+    const lo=f.p.filter(p=>p[2]<0.6).length, hi=f.p.filter(p=>p[2]>=1.3).length;
+    showTip(e,`<b>${f.t.toFixed(2)}초</b><br>머리·어깨 ${hi} · 몸통 ${f.p.length-lo-hi} · 다리 ${lo}<br>점 중심 높이 ${f.pc?f.pc[2].toFixed(2)+' m':'—'}<br>트래커 높이 ${f.tr[2].toFixed(2)} m`); };
+  hit.onmouseleave=()=>{ hideTip(); cross.setAttribute('visibility','hidden'); };
+  hit.onclick=e=>{ const r=svg.getBoundingClientRect(), t=t0+(e.clientX-r.left-L)/(w-L-R)*(t1-t0); idx=Math.max(0,F.findIndex(f=>f.t>=t)); clock=F[idx].t; drawPlayer(); };
+}
+
+/* ---------- 3. sway chart ---------- */
+let swayMarker=null, swayX=null;
+function drawSway(){
+  const svg=$('sway'); clear(svg); const S=W.series, w=svg.getBoundingClientRect().width, h=240, L=44, R=12, T=14, B=26;
+  const t0=S.t[0], t1=S.t[S.t.length-1], X=t=>L+(t-t0)/(t1-t0)*(w-L-R), Y=v=>T+(25-Math.max(-25,Math.min(25,v)))/50*(h-T-B);
+  swayX=X;
+  axis(svg,L,w-R,T,h-B,[10,15,20,25,30,35].filter(v=>v>=t0&&v<=t1),[-20,-10,0,10,20],X,Y,v=>v+'초',v=>(v>0?'+':'')+v,'cm');
+  el('line',{x1:L,x2:w-R,y1:Y(0),y2:Y(0),stroke:css('--text-muted')},svg);
+  const path=(arr,col)=>{ let d=''; arr.forEach((v,i)=>{ if(v==null||isNaN(v)) return; d+=(d?'L':'M')+X(S.t[i]).toFixed(1)+','+Y(v).toFixed(1); }); el('path',{d,fill:'none',stroke:col,'stroke-width':2,'stroke-linejoin':'round'},svg); };
+  path(S.sw_pt,css('--pc')); path(S.sw_tr,css('--track'));
+  swayMarker=el('line',{y1:T,y2:h-B,stroke:css('--text-primary'),'stroke-width':1},svg);
+  const hit=el('rect',{x:L,y:T,width:w-L-R,height:h-T-B,fill:'transparent'},svg);
+  const cross=el('line',{y1:T,y2:h-B,stroke:css('--text-muted'),'stroke-dasharray':'3 3',visibility:'hidden'},svg);
+  hit.onmousemove=e=>{ const r=svg.getBoundingClientRect(), t=t0+(e.clientX-r.left-L)/(w-L-R)*(t1-t0); let i=S.t.findIndex(v=>v>=t); if(i<0)i=S.t.length-1;
+    cross.setAttribute('x1',X(S.t[i])); cross.setAttribute('x2',X(S.t[i])); cross.setAttribute('visibility','visible');
+    showTip(e,`<b>${S.t[i].toFixed(2)}초</b><br><span style="color:var(--track)">●</span> 트래커 ${S.sw_tr[i]>0?'+':''}${S.sw_tr[i].toFixed(1)} cm<br><span style="color:var(--pc)">●</span> 점 중심 ${S.sw_pt[i]==null?'—':(S.sw_pt[i]>0?'+':'')+S.sw_pt[i].toFixed(1)+' cm'}`); };
+  hit.onmouseleave=()=>{ hideTip(); cross.setAttribute('visibility','hidden'); };
+  drawMarker();
+}
+function drawMarker(){ if(!swayMarker||!swayX) return; const x=swayX(F[idx].t); swayMarker.setAttribute('x1',x); swayMarker.setAttribute('x2',x); }
+
+/* ---------- 4. histogram (small multiples, shared x) ---------- */
+function drawHist(){
+  const svg=$('hist'); clear(svg); const w=svg.getBoundingClientRect().width, L=44, R=12;
+  const bins=[]; for(let b=0;b<30;b+=2) bins.push(b);
+  const cnt=a=>bins.map(b=>a.filter(v=>v>=b&&v<b+2).length/a.length*100);
+  const rows=[['트래커',W.stats.jump_tr_all,css('--track'),W.stats.jump_tr],['점 중심',W.stats.jump_pc_all,css('--pc'),W.stats.jump_pc]];
+  const X=v=>L+v/30*(w-L-R), bw=(w-L-R)/15-2, ph=100;
+  const mx=Math.max(...rows.flatMap(r=>cnt(r[1])));
+  rows.forEach(([name,arr,col,med],k)=>{
+    const y0=18+k*(ph+40), Y=p=>y0+ph-p/mx*ph;
+    const t=el('text',{x:L,y:y0-4},svg); t.textContent=name+' · 중앙값 '+med.toFixed(1)+' cm';
+    el('line',{x1:L,x2:w-R,y1:y0+ph,y2:y0+ph,stroke:css('--text-muted')},svg);
+    cnt(arr).forEach((p,i)=>{ const hh=Math.max(0,y0+ph-Y(p)); const r=el('path',{d:`M${X(bins[i])+1},${y0+ph} v${-Math.max(0,hh-4)} q0,-4 4,-4 h${bw-8} q4,0 4,4 v${Math.max(0,hh-4)} z`,fill:col},svg);
+      const hit=el('rect',{x:X(bins[i]),y:y0,width:bw+2,height:ph,fill:'transparent'},svg);
+      hit.onmousemove=e=>showTip(e,`<b>${name}</b><br>${bins[i]}–${bins[i]+2} cm: 프레임의 ${p.toFixed(1)}%`); hit.onmouseleave=hideTip; });
+    el('line',{x1:X(med),x2:X(med),y1:y0,y2:y0+ph,stroke:css('--text-primary'),'stroke-dasharray':'4 3'},svg);
+    if(k===1) [0,5,10,15,20,25,30].forEach(v=>{ const tt=el('text',{x:X(v),y:y0+ph+16,'text-anchor':'middle'},svg); tt.textContent=v+(v===30?' cm':''); });
+  });
+  const t=el('text',{x:X(6),y:12+0*(ph+40)+ph+30,'text-anchor':'middle'},svg); t.textContent='';
+}
+
+/* ---------- 6. segments ---------- */
+function drawSeg(){
+  const svg=$('seg'), U=D.unsteady; clear(svg); const w=svg.getBoundingClientRect().width, L=50, R=12;
+  $('warnT').textContent=U.warn.toFixed(1); $('dropT').textContent=U.drop.toFixed(1);
+  const t0=0, t1=U.end, X=t=>L+(t-t0)/(t1-t0)*(w-L-R);
+  const nA=[U.warn-8,U.warn], sA=[U.warn+1,U.drop-0.3];
+  const panels=[['속도 (m/s)',U.speed,[0,1.6],[0,0.5,1.0,1.5]],['몸 중심 높이 (m)',U.z,[0,1.6],[0,0.5,1.0,1.5]]];
+  const ph=95; let y0=20;
+  panels.forEach(([lab,arr,dom,ticks],k)=>{
+    const Y=v=>y0+ph-(Math.max(dom[0],Math.min(dom[1],v))-dom[0])/(dom[1]-dom[0])*ph;
+    el('rect',{x:X(nA[0]),y:y0,width:X(nA[1])-X(nA[0]),height:ph,fill:css('--normal'),opacity:.16},svg);
+    el('rect',{x:X(sA[0]),y:y0,width:X(sA[1])-X(sA[0]),height:ph,fill:css('--stumble'),opacity:.16},svg);
+    axis(svg,L,w-R,y0,y0+ph,[],ticks,X,Y,v=>v,v=>v.toFixed(1),lab);
+    let d=''; arr.forEach(([t,v])=>{ d+=(d?'L':'M')+X(t).toFixed(1)+','+Y(v).toFixed(1); }); el('path',{d,fill:'none',stroke:css('--text-primary'),'stroke-width':1.5,opacity:.8},svg);
+    [[U.warn,'비틀 지시'],[U.drop,'주저앉기 시작']].forEach(([t,n])=>{ el('line',{x1:X(t),x2:X(t),y1:y0,y2:y0+ph,stroke:css('--text-secondary'),'stroke-dasharray':'4 3'},svg); if(k===0){ const tt=el('text',{x:X(t)+4,y:y0+12},svg); tt.textContent=n; } });
+    y0+=ph+30;
+  });
+  // windows row
+  const wy=y0-6;
+  const tt=el('text',{x:L,y:wy-4},svg); tt.textContent='3초 창 (0.5초마다)';
+  for(let e=3; e<=t1; e+=0.5){ const inN=e-3>=nA[0]-1e-9 && e<=nA[1]+1e-9, inS=e-3>=sA[0]-1e-9 && e<=sA[1]+1e-9;
+    el('rect',{x:X(e)-1,y:wy,width:2,height:10,fill:inN?css('--normal'):inS?css('--stumble'):css('--grid')},svg); }
+  [0,10,20,30,40].forEach(v=>{ if(v<=t1){ const t=el('text',{x:X(v),y:wy+26,'text-anchor':'middle'},svg); t.textContent=v+'초'; } });
+  const win=el('rect',{y:20,height:wy+10-20,fill:'none',stroke:css('--text-primary'),'stroke-width':2,rx:4},svg);
+  const upd=()=>{ const e=+$('win').value; win.setAttribute('x',X(e-3)); win.setAttribute('width',X(e)-X(e-3));
+    const inN=e-3>=nA[0]-1e-9 && e<=nA[1]+1e-9, inS=e-3>=sA[0]-1e-9 && e<=sA[1]+1e-9;
+    $('winLab').innerHTML=`${(e-3).toFixed(1)}–${e.toFixed(1)}초 → ` + (inN?'<b style="color:var(--normal)">평소 걷기 창</b>':inS?'<b style="color:var(--stumble)">비틀 창</b>':'<span class="muted">버림 (구간 밖이거나 경계에 걸침)</span>'); };
+  $('win').max=Math.floor(t1*2)/2; $('win').oninput=upd; upd();
+}
+
+function all(){ drawPlayer(); drawBands(); drawSway(); drawHist(); drawSeg(); }
+idx = F.findIndex(f=>f.t>=12); if(idx<0) idx=0;
+all(); addEventListener('resize', all);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', all);
+</script>
+</body>
+</html>

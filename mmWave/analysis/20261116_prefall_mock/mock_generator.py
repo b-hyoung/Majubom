@@ -54,6 +54,8 @@ def load_walk_params():
 class Person:
     def __init__(self, rng, walk):
         self.z_walk = rng.normal(walk["z_mean"], 0.05)               # body centre while walking (this ceiling setup)
+        if WIDE_Z:                                                   # real people 0.92-1.27 m on the radar (vic .. park)
+            self.z_walk = walk["z_mean"] * rng.uniform(0.85, 1.35)
         self.speed_scale = rng.normal(1.08, 0.12)                    # calibrated: first run walked 7% slower than lee/kim
         self.cadence = rng.normal(walk["normal"]["cadence_hz"][0], 0.07)
         self.jitter = rng.uniform(0.32, 0.65)                       # radar noise level (calibrated: first run swayed 30% more than real)
@@ -201,6 +203,28 @@ def mixed_trial(rng, trials, weaken):
 
 LEAD_WALK = (12.0, 25.0)   # normal walking before the scenario; (0, 3) = starts right after standing up beside the bed
 START_STAND = False        # stand still 1-3 s first (just got out of bed)
+WIDE_Z = False             # body height 0.85-1.35 x the lee/kim walking height instead of ±5%
+DECEL = None               # (min, max) s of slowing down with short steps before a deliberate stop / sit / crouch
+# Real control trials (4 people, 1 s smoothed speed from 80% to 20% of walking): stop 0.6-3.2 s, sit 0.4-8 s,
+# crouch 0.6-3.8 s, median about 2 s. The old mock stopped in 0.66 s, so slowing down to stop never appeared as a non-fall.
+
+
+FALL_VAR = 1.0             # x step-to-step variation during the warning (real: speed / stride variation above the old mock)
+FALL_SWAY = 1.0            # x lateral sway during the warning
+STILL_SPEED_RANGE = None   # (min, max) tracker speed while standing in a deliberate stop (real people shift weight)
+
+
+def ctrl_still(rng):
+    return rng.uniform(*STILL_SPEED_RANGE) if STILL_SPEED_RANGE else 0.03
+
+
+def slow_down(tr, rng, gait):
+    if DECEL:
+        sec = rng.uniform(*DECEL)
+        end, osc, sway = rng.uniform(0.1, 0.3), rng.uniform(0.2, 1.0), rng.uniform(0.0, 0.6)
+        ease = lambda u: u * u * (3 - 2 * u)
+        tr.walk(sec, gait, speed_ratio=lambda u: 1 - (1 - end) * ease(u), osc_ratio=lambda u: 1 + osc * u,
+                sway_ratio=lambda u: 1 + sway * u)
 
 
 def episode_from_profile(rng, person, walk, kind, prof, mix=False):
@@ -221,13 +245,13 @@ def episode_from_profile(rng, person, walk, kind, prof, mix=False):
         hold = lambda k: (lambda u, v=k: 1 + (v - 1) * min(1.0, u / 0.3))
         info["warn_start"] = tr.t                                  # the warning behaviour starts here
         if kind == "unsteady_fall":
-            tr.walk(pre, gait, speed_ratio=hold(J(r["speed_ratio"])), osc_ratio=hold(J(r["osc_ratio"])),
-                    sway_ratio=hold(J(r["sway_ratio"])))
+            tr.walk(pre, gait, speed_ratio=hold(J(r["speed_ratio"])), osc_ratio=hold(J(r["osc_ratio"]) * FALL_VAR),
+                    sway_ratio=hold(J(r["sway_ratio"]) * FALL_SWAY))
         elif kind == "freeze_collapse":
             slow = min(0.8, J(r["slow_frac"]))
             walk_ratio = min(1.0, max(0.1, (r["speed_ratio"] - slow * 0.07) / (1 - slow)))
-            tr.walk(pre * (1 - slow), gait, speed_ratio=hold(J(walk_ratio)), osc_ratio=hold(J(r["osc_ratio"])),
-                    sway_ratio=hold(J(r["sway_ratio"])))
+            tr.walk(pre * (1 - slow), gait, speed_ratio=hold(J(walk_ratio)), osc_ratio=hold(J(r["osc_ratio"]) * FALL_VAR),
+                    sway_ratio=hold(J(r["sway_ratio"]) * FALL_SWAY))
             tr.stand(pre * slow, speed=0.07, sway_ratio=lambda u, v=J(r["sway_ratio"]): v / 0.6)
         else:  # dizzy: standing, tracker speed stays at the measured share of walking speed
             stand_speed = J(r["speed_ratio"]) * walk[gait]["speed_mean"][0] * person.speed_scale
@@ -245,11 +269,13 @@ def episode_from_profile(rng, person, walk, kind, prof, mix=False):
     elif kind.startswith("walk_"):
         tr.walk(rng.uniform(15, 30), kind.split("_")[1])
     elif kind == "stop_stand":
-        tr.stand(rng.uniform(3, 10)); tr.walk(rng.uniform(5, 10), gait)
+        slow_down(tr, rng, gait)
+        tr.stand(rng.uniform(3, 10), speed=ctrl_still(rng)); tr.walk(rng.uniform(5, 10), gait)
     else:  # sit_chair / crouch: lowest body-centre height measured in the real control trials
         r = prof[kind][rng.integers(len(prof[kind]))]
         low = person.z_walk * J(r["min_z"] / r["walk_z"])
-        tr.stand(rng.uniform(0.5, 1.5))
+        slow_down(tr, rng, gait)
+        tr.stand(rng.uniform(0.5, 1.5), speed=ctrl_still(rng))
         tr.move_z(rng.uniform(0.6, 1.4), person.z_walk, low); tr.stand(rng.uniform(1, 8), z=low)
         tr.move_z(rng.uniform(0.6, 1.4), low, person.z_walk); tr.walk(rng.uniform(4, 8), gait)
     info["frames"] = np.array(tr.rows, dtype=float)
@@ -319,12 +345,22 @@ def main():
     ap.add_argument("--lead-walk", type=float, nargs=2, default=None, metavar=("MIN", "MAX"),
                     help="seconds of normal walking before the scenario (default 12 25; 0 3 = right after getting up)")
     ap.add_argument("--start-stand", action="store_true", help="begin standing still 1-3 s beside the bed")
+    ap.add_argument("--wide-z", action="store_true", help="body height 0.85-1.35 x walking height (tall / short people)")
+    ap.add_argument("--decel", type=float, nargs=2, default=None, metavar=("MIN", "MAX"),
+                    help="seconds of slowing down before a deliberate stop / sit / crouch (real: about 1 4)")
+    ap.add_argument("--fall-var", type=float, default=1.0, help="x step-to-step variation during the fall warning")
+    ap.add_argument("--fall-sway", type=float, default=1.0, help="x lateral sway during the fall warning")
+    ap.add_argument("--still-speed", type=float, nargs=2, default=None, help="tracker speed range while standing in a stop")
     a = ap.parse_args()
     prof = load_profile(a.profile, a.exclude_session) if a.profile else None
-    global LEAD_WALK, START_STAND
+    global LEAD_WALK, START_STAND, WIDE_Z, DECEL, FALL_VAR, FALL_SWAY, STILL_SPEED_RANGE
+    FALL_VAR, FALL_SWAY = a.fall_var, a.fall_sway
+    STILL_SPEED_RANGE = tuple(a.still_speed) if a.still_speed else None
     if a.lead_walk:
         LEAD_WALK = tuple(a.lead_walk)
     START_STAND = a.start_stand
+    WIDE_Z = a.wide_z
+    DECEL = tuple(a.decel) if a.decel else None
     rng = np.random.default_rng(a.seed)
     walk = load_walk_params()
     eps = []

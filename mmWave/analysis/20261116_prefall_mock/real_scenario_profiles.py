@@ -8,7 +8,7 @@ For each fall trial (unsteady_fall / freeze_collapse / dizzy_collapse):
 Measured: warning duration, speed ratio, speed-oscillation ratio, lateral sway ratio (std around the 1 s smoothed
 path), share of frames slower than 0.15 m/s, drop seconds, landing height, shift during the drop.
 Control trials give the same numbers for sit_chair / crouch / stop_stand look-alikes.
-Usage: python real_scenario_profiles.py <session_dir> [...]   → real_scenario_profiles.json
+Usage: python real_scenario_profiles.py <session_dir> [...]   → real_scenario_profiles.json (or $PROFILE_OUT)
 """
 import json
 import os
@@ -100,7 +100,7 @@ def main():
                                               round(float(np.median([r[k] for r in rs if r[k] is not None])), 3),
                                               round(float(np.max([r[k] for r in rs if r[k] is not None])), 3)] for k in keys}}
     json.dump({"sessions": [os.path.basename(s) for s in sys.argv[1:]], "trials": rows, "summary_min_median_max": summary},
-              open(os.path.join(HERE, "real_scenario_profiles.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+              open(os.path.join(HERE, os.environ.get("PROFILE_OUT", "real_scenario_profiles.json")), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for kind, s in summary.items():
         print(kind, json.dumps(s, ensure_ascii=False))
     for r in rows:
