@@ -80,8 +80,79 @@ class JsonTrees:
         return np.column_stack([1 - p, p])
 
 
-def load_model(path):
-    """XGBClassifier when xgboost is installed, otherwise the numpy tree evaluator."""
+class LgbTrees:
+    """Evaluates a LightGBM binary model saved with booster.dump_model() (JSON) with numpy only, so the Pi needs no
+    lightgbm. Numerical splits only ('<='); a missing value (NaN) follows default_left. Same output as
+    LGBMClassifier.predict_proba (checked by analysis/20261116_prefall_mock/prefall_v4.py)."""
+
+    def __init__(self, path):
+        d = json.load(open(path, encoding="utf-8"))
+        if not str(d.get("objective", "")).startswith("binary"):
+            raise ValueError("only binary LightGBM models are supported")
+        self.trees = [t["tree_structure"] for t in d["tree_info"]]
+
+    @staticmethod
+    def _leaf(node, x):
+        while "leaf_value" not in node:
+            v = x[node["split_feature"]]
+            if node["decision_type"] != "<=":
+                raise ValueError("only numerical splits are supported")
+            if np.isnan(v):
+                go_left = node["default_left"] if node.get("missing_type") != "None" else 0.0 <= node["threshold"]
+            else:
+                go_left = v <= node["threshold"]
+            node = node["left_child"] if go_left else node["right_child"]
+        return node["leaf_value"]
+
+    def predict_proba(self, X):
+        X = np.asarray(X, dtype=float)
+        out = np.array([sum(self._leaf(t, x) for t in self.trees) for x in X])
+        p = 1 / (1 + np.exp(-out))
+        return np.column_stack([1 - p, p])
+
+
+WEAVE_SEC, WEAVE_FS, WEAVE_SMOOTH_SEC, WEAVE_MIN_SPEED = 5.0, 20.0, 1.0, 0.15
+
+
+def weave(frames, end):
+    """Side-to-side wandering in the last 5 s (degrees): total heading change minus net heading change.
+    Path = track x, y on a 20 Hz grid smoothed with a 1 s moving average (edges padded, so only past frames are used);
+    heading changes while slower than 0.15 m/s are ignored. Normal walking ~36 deg, unsteady stumbling ~175 deg
+    (analysis/20261116_prefall_mock/upper_slow_clean.py). NaN when there are too few frames."""
+    span = WEAVE_SEC + 1.5
+    sel = [f for f in frames if end - span < f[0] <= end]
+    if len(sel) < 30:
+        return float("nan")
+    a = np.array(sel)
+    t, xy = a[:, 0], a[:, 1:3]
+    # grid anchored to the window end (not to the first frame), so the result does not depend on which older
+    # frames happen to be in the buffer
+    g = end - np.arange(int(span * WEAVE_FS))[::-1] / WEAVE_FS
+    g = g[g >= t[0] - 1 / WEAVE_FS]
+    if len(g) < 3:
+        return float("nan")
+    gx = np.column_stack([np.interp(g, t, xy[:, i]) for i in (0, 1)])
+    k = int(WEAVE_SMOOTH_SEC * WEAVE_FS)
+    pad = np.pad(gx, ((k // 2, k - 1 - k // 2), (0, 0)), mode="edge")
+    sm = np.column_stack([np.convolve(pad[:, i], np.ones(k) / k, mode="valid") for i in (0, 1)])
+    v = np.gradient(sm, axis=0) * WEAVE_FS
+    hd = np.unwrap(np.arctan2(v[:, 1], v[:, 0]))
+    dh = np.diff(hd, prepend=hd[0])
+    dh[np.linalg.norm(v, axis=1) < WEAVE_MIN_SPEED] = 0.0
+    hd_t = np.interp(t, g, np.cumsum(dh))
+    abs_t = np.interp(t, g, np.cumsum(np.abs(dh)))
+    i = np.where(t > end - WEAVE_SEC)[0]
+    if len(i) < 20:
+        return float("nan")
+    net = abs(hd_t[i[-1]] - hd_t[i[0]])
+    return float(np.degrees(abs_t[i[-1]] - abs_t[i[0]] - net))
+
+
+def load_model(path, kind="xgboost"):
+    """kind 'lightgbm': numpy evaluator of a dumped LightGBM model. Otherwise XGBClassifier when xgboost is installed,
+    else the numpy tree evaluator."""
+    if kind == "lightgbm":
+        return LgbTrees(path)
     try:
         from xgboost import XGBClassifier
     except ImportError:
@@ -108,7 +179,10 @@ class PreFallPredictor:
     def __init__(self, model_path=os.path.join(HERE, "models", "prefall_xgb.json"),
                  meta_path=os.path.join(HERE, "models", "prefall_xgb_meta.json")):
         self.meta = json.load(open(meta_path, encoding="utf-8"))
-        self.model = load_model(model_path)
+        if "model_file" in self.meta:   # v4+: the meta names its model file and type
+            model_path = os.path.join(os.path.dirname(meta_path), self.meta["model_file"])
+        self.model = load_model(model_path, self.meta.get("model_type", "xgboost"))
+        self.use_weave = "weave" in self.meta["features"]
         self.win = float(self.meta["window_sec"])
         self.step = float(self.meta["step_sec"])
         self.base_sec = float(self.meta.get("baseline_sec", 10.0))
@@ -154,7 +228,7 @@ class PreFallPredictor:
         if rel <= self.base_sec:
             self.first.append(frame)
         self.recent.append(frame)
-        while self.recent and rel - self.recent[0][0] > self.win + 3.5:
+        while self.recent and rel - self.recent[0][0] > self.win + 5.0:   # weave needs 6.5 s
             self.recent.popleft()
         if self.base is None and self.reference:
             self.base = {k: float(v) for k, v in self.meta["reference"].items()}
@@ -181,8 +255,10 @@ class PreFallPredictor:
             self.rows[key] = g
             for old in [k for k in self.rows if k < key - 3.5]:
                 del self.rows[old]
-            prob = float(self.model.predict_proba(np.array([features(g, self.base, self.rows.get(round(end - 1.5, 2)),
-                                                                     self.rows.get(round(end - 3.0, 2)))]))[0, 1])
+            vec = features(g, self.base, self.rows.get(round(end - 1.5, 2)), self.rows.get(round(end - 3.0, 2)))
+            if self.use_weave:
+                vec.append(weave(self.recent, end))
+            prob = float(self.model.predict_proba(np.array([vec], dtype=float))[0, 1])
             self.probs.append(prob)
             zs = [f[3] for f in self.recent if end - 0.5 < f[0] <= end]
             upright = bool(zs) and float(np.median(zs)) >= self.upright * self.walk_z

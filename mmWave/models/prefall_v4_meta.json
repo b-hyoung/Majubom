@@ -1,0 +1,262 @@
+{
+ "created": "2026-12-18",
+ "version": 4,
+ "status": "candidate, not deployed",
+ "model_file": "prefall_lgb_v4.json",
+ "model_type": "lightgbm",
+ "scenarios": [
+  "unsteady_fall",
+  "freeze_collapse"
+ ],
+ "baseline": "reference",
+ "reference": {
+  "speed": 0.789,
+  "speed_cv": 0.209,
+  "sway": 0.028,
+  "freeze_ratio": 0.0,
+  "stride_length": 1.004,
+  "stride_cv": 0.049
+ },
+ "reference_walk_z": 0.9808409967802802,
+ "start_sec": 3.0,
+ "walking_gate": false,
+ "window_sec": 3,
+ "step_sec": 0.5,
+ "label": "window ends after the warning cue (fall trials); windows after the mat cue left out of training",
+ "trend_lags_sec": [
+  1.5,
+  3.0
+ ],
+ "rule": "mean of last 3 windows >= threshold and upright (body centre >= 80% of reference walking height)",
+ "threshold": 0.575,
+ "upright_ratio": 0.8,
+ "features": [
+  "speed_ratio",
+  "speed_cv_ratio",
+  "sway_ratio",
+  "freeze_diff",
+  "stride_cv_ratio",
+  "straightness",
+  "speed",
+  "d_speed_1.5s",
+  "d_speed_cv_1.5s",
+  "d_sway_1.5s",
+  "d_freeze_1.5s",
+  "d_speed_3s",
+  "d_speed_cv_3s",
+  "d_sway_3s",
+  "d_freeze_3s",
+  "weave"
+ ],
+ "weave": "prefall_predictor.weave: last 5 s, total minus net heading change (deg), 1 s smoothed path, < 0.15 m/s ignored",
+ "algorithm": "LightGBM 300 trees, learning rate 0.05, 31 leaves (leaf-wise), subsample 0.9, colsample 0.9",
+ "training": {
+  "mock": [
+   "mock_lead_train.pkl",
+   "mock_exit_train.pkl"
+  ],
+  "real_sessions": [
+   "TEST_20261116_152746",
+   "TEST_20261116_153708",
+   "TEST_20261116_154621",
+   "TEST_20261116_161406",
+   "TEST_20261116_163825",
+   "TEST_20261116_170337",
+   "TEST_20261117_204837",
+   "TEST_20261117_205719",
+   "TEST_20261117_210533",
+   "TEST_20261117_211440",
+   "TEST_20261117_212447",
+   "TEST_20261117_213554",
+   "TEST_20261204_120150",
+   "TEST_20261211_134050",
+   "TEST_20261211_141851",
+   "TEST_20261211_154648"
+  ],
+  "real_share": 0.15,
+  "people": [
+   "lee",
+   "kim",
+   "vic",
+   "park",
+   "s01",
+   "s02",
+   "s03",
+   "s04"
+  ]
+ },
+ "results": {
+  "left_out_at_threshold": {
+   "seed 0": {
+    "before_mat_caught": 29,
+    "to_drop_caught": 33,
+    "control_alarm": 11,
+    "mean_lead_to_drop": 6.7,
+    "by_person_before_mat": {
+     "lee": [
+      7,
+      11,
+      1,
+      12
+     ],
+     "kim": [
+      9,
+      12,
+      0,
+      12
+     ],
+     "vic": [
+      2,
+      11,
+      2,
+      12
+     ],
+     "park": [
+      3,
+      9,
+      3,
+      12
+     ],
+     "s01": [
+      3,
+      3,
+      2,
+      4
+     ],
+     "s02": [
+      2,
+      4,
+      1,
+      4
+     ],
+     "s03": [
+      3,
+      4,
+      2,
+      4
+     ],
+     "s04": [
+      0,
+      4,
+      0,
+      4
+     ]
+    }
+   },
+   "seed 1": {
+    "before_mat_caught": 34,
+    "to_drop_caught": 39,
+    "control_alarm": 11,
+    "mean_lead_to_drop": 6.62,
+    "by_person_before_mat": {
+     "lee": [
+      9,
+      11,
+      1,
+      12
+     ],
+     "kim": [
+      8,
+      12,
+      1,
+      12
+     ],
+     "vic": [
+      4,
+      11,
+      2,
+      12
+     ],
+     "park": [
+      4,
+      9,
+      3,
+      12
+     ],
+     "s01": [
+      3,
+      3,
+      1,
+      4
+     ],
+     "s02": [
+      2,
+      4,
+      1,
+      4
+     ],
+     "s03": [
+      3,
+      4,
+      1,
+      4
+     ],
+     "s04": [
+      1,
+      4,
+      1,
+      4
+     ]
+    }
+   },
+   "seed 2": {
+    "before_mat_caught": 28,
+    "to_drop_caught": 35,
+    "control_alarm": 8,
+    "mean_lead_to_drop": 6.67,
+    "by_person_before_mat": {
+     "lee": [
+      7,
+      11,
+      1,
+      12
+     ],
+     "kim": [
+      8,
+      12,
+      0,
+      12
+     ],
+     "vic": [
+      3,
+      11,
+      1,
+      12
+     ],
+     "park": [
+      3,
+      9,
+      3,
+      12
+     ],
+     "s01": [
+      2,
+      3,
+      0,
+      4
+     ],
+     "s02": [
+      2,
+      4,
+      0,
+      4
+     ],
+     "s03": [
+      3,
+      4,
+      2,
+      4
+     ],
+     "s04": [
+      0,
+      4,
+      1,
+      4
+     ]
+    }
+   }
+  },
+  "note": "leave-one-person-out, 58 falls / 64 controls; 'before mat' = alarm before the walk to the mat"
+ },
+ "previous_version": "v3: XGBoost depth 4, 15 inputs, label = drop within 8 s (prefall_xgb.json)"
+}
