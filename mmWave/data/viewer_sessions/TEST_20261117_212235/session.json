@@ -1,0 +1,18 @@
+{
+ "session": "TEST",
+ "description": "기능 시험(비교에 쓰지 않음)",
+ "default_truth": "unknown",
+ "participant": "park",
+ "activity": "pre-fall scenarios round 2: stop_stand, unsteady_fall, freeze_collapse, crouch, ",
+ "note": "Record-FallScenario.ps1 round 2",
+ "started_at": 1794918155.6620514,
+ "stopped_at": 1794918275.408834,
+ "stop_reason": "user",
+ "height_m": 2.7,
+ "tilt_deg": 90.0,
+ "upside_down": true,
+ "reader_commit": "82c4474",
+ "frames": 2178,
+ "corrupt": 0,
+ "label_changes": 0
+}

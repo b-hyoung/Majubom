@@ -1,0 +1,6 @@
+{"t": 1794810526.817, "event": "track_new", "tid": 28, "pos": [0.35, 2.9], "text": "새 번호 28번이 생겼습니다.", "check": false}
+{"t": 1794810591.725, "event": "track_new", "tid": 29, "pos": [0.14, 0.16], "text": "새 번호 29번이 생겼습니다.", "check": false}
+{"t": 1794810708.969, "event": "track_new", "tid": 0, "pos": [0.96, 3.01], "text": "새 번호 0번이 생겼습니다.", "check": false}
+{"t": 1794810711.851, "tid": 0, "event": "track_end", "truth": null}
+{"t": 1794810711.851, "event": "track_gone", "tid": 0, "pos": [0.86, 3.08], "text": "0번이 사라졌습니다.", "check": false}
+{"t": 1794810963.182, "event": "track_new", "tid": 1, "pos": [-0.38, -0.06], "text": "새 번호 1번이 생겼습니다.", "check": false}

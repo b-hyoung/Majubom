@@ -1,0 +1,18 @@
+{
+ "session": "TEST",
+ "description": "기능 시험(비교에 쓰지 않음)",
+ "default_truth": "unknown",
+ "participant": "lee",
+ "activity": "pre-fall scenarios round 1: unsteady_fall, walk_normal, freeze_collapse, sit_cha",
+ "note": "Record-FallScenario.ps1 round 1",
+ "started_at": 1794810466.5641484,
+ "stopped_at": 1794810995.1807437,
+ "stop_reason": "user",
+ "height_m": 2.7,
+ "tilt_deg": 90.0,
+ "upside_down": true,
+ "reader_commit": "77ccfc8",
+ "frames": 9611,
+ "corrupt": 0,
+ "label_changes": 0
+}

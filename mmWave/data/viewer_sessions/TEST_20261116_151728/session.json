@@ -1,0 +1,18 @@
+{
+ "session": "TEST",
+ "description": "기능 시험(비교에 쓰지 않음)",
+ "default_truth": "unknown",
+ "participant": "lee",
+ "activity": "gait: 평소 걷기, 종종걸음, 천천히 걷기",
+ "note": "tools/Record-CamMmw.ps1",
+ "started_at": 1794809848.033152,
+ "stopped_at": 1794810273.2322705,
+ "stop_reason": "user",
+ "height_m": 2.7,
+ "tilt_deg": 90.0,
+ "upside_down": true,
+ "reader_commit": "77ccfc8",
+ "frames": 7731,
+ "corrupt": 0,
+ "label_changes": 0
+}

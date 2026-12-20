@@ -1,0 +1,266 @@
+{
+    "mmwave_session":  "TEST_20261116_154621",
+    "kind":  "prefall_scenario",
+    "participant":  "lee",
+    "round":  3,
+    "trials":  [
+                   "freeze_collapse",
+                   "crouch",
+                   "dizzy_collapse",
+                   "walk_normal",
+                   "unsteady_fall",
+                   "sit_chair",
+                   "freeze_collapse",
+                   "stop_stand",
+                   "dizzy_collapse",
+                   "unsteady_fall"
+               ],
+    "marks":  [
+                  {
+                      "label":  "걷기",
+                      "time":  "15:46:48.230",
+                      "trial":  1,
+                      "kind":  "freeze_collapse"
+                  },
+                  {
+                      "label":  "종종",
+                      "time":  "15:47:06.413",
+                      "trial":  1,
+                      "kind":  "freeze_collapse"
+                  },
+                  {
+                      "label":  "멈칫",
+                      "time":  "15:47:15.029",
+                      "trial":  1,
+                      "kind":  "freeze_collapse"
+                  },
+                  {
+                      "label":  "매트앉기",
+                      "time":  "15:47:19.455",
+                      "trial":  1,
+                      "kind":  "freeze_collapse"
+                  },
+                  {
+                      "label":  "일어나기",
+                      "time":  "15:47:31.082",
+                      "trial":  1,
+                      "kind":  "freeze_collapse"
+                  },
+                  {
+                      "label":  "걷기",
+                      "time":  "15:47:41.590",
+                      "trial":  2,
+                      "kind":  "crouch"
+                  },
+                  {
+                      "label":  "쪼그리기",
+                      "time":  "15:47:59.734",
+                      "trial":  2,
+                      "kind":  "crouch"
+                  },
+                  {
+                      "label":  "일어서기",
+                      "time":  "15:48:06.607",
+                      "trial":  2,
+                      "kind":  "crouch"
+                  },
+                  {
+                      "label":  "걷기",
+                      "time":  "15:48:12.373",
+                      "trial":  2,
+                      "kind":  "crouch"
+                  },
+                  {
+                      "label":  "걷기",
+                      "time":  "15:48:30.416",
+                      "trial":  3,
+                      "kind":  "dizzy_collapse"
+                  },
+                  {
+                      "label":  "서기",
+                      "time":  "15:48:48.584",
+                      "trial":  3,
+                      "kind":  "dizzy_collapse"
+                  },
+                  {
+                      "label":  "어지럼",
+                      "time":  "15:48:55.364",
+                      "trial":  3,
+                      "kind":  "dizzy_collapse"
+                  },
+                  {
+                      "label":  "매트앉기",
+                      "time":  "15:49:06.112",
+                      "trial":  3,
+                      "kind":  "dizzy_collapse"
+                  },
+                  {
+                      "label":  "일어나기",
+                      "time":  "15:49:17.804",
+                      "trial":  3,
+                      "kind":  "dizzy_collapse"
+                  },
+                  {
+                      "label":  "걷기",
+                      "time":  "15:49:28.338",
+                      "trial":  4,
+                      "kind":  "walk_normal"
+                  },
+                  {
+                      "label":  "걷기",
+                      "time":  "15:49:46.483",
+                      "trial":  4,
+                      "kind":  "walk_normal"
+                  },
+                  {
+                      "label":  "걷기",
+                      "time":  "15:50:04.644",
+                      "trial":  5,
+                      "kind":  "unsteady_fall"
+                  },
+                  {
+                      "label":  "비틀",
+                      "time":  "15:50:22.775",
+                      "trial":  5,
+                      "kind":  "unsteady_fall"
+                  },
+                  {
+                      "label":  "매트앉기",
+                      "time":  "15:50:31.824",
+                      "trial":  5,
+                      "kind":  "unsteady_fall"
+                  },
+                  {
+                      "label":  "일어나기",
+                      "time":  "15:50:43.489",
+                      "trial":  5,
+                      "kind":  "unsteady_fall"
+                  },
+                  {
+                      "label":  "걷기",
+                      "time":  "15:50:54.002",
+                      "trial":  6,
+                      "kind":  "sit_chair"
+                  },
+                  {
+                      "label":  "의자앉기",
+                      "time":  "15:51:12.121",
+                      "trial":  6,
+                      "kind":  "sit_chair"
+                  },
+                  {
+                      "label":  "의자일어남",
+                      "time":  "15:51:22.372",
+                      "trial":  6,
+                      "kind":  "sit_chair"
+                  },
+                  {
+                      "label":  "걷기",
+                      "time":  "15:51:29.894",
+                      "trial":  7,
+                      "kind":  "freeze_collapse"
+                  },
+                  {
+                      "label":  "종종",
+                      "time":  "15:51:47.924",
+                      "trial":  7,
+                      "kind":  "freeze_collapse"
+                  },
+                  {
+                      "label":  "멈칫",
+                      "time":  "15:51:56.556",
+                      "trial":  7,
+                      "kind":  "freeze_collapse"
+                  },
+                  {
+                      "label":  "매트앉기",
+                      "time":  "15:52:00.984",
+                      "trial":  7,
+                      "kind":  "freeze_collapse"
+                  },
+                  {
+                      "label":  "일어나기",
+                      "time":  "15:52:12.614",
+                      "trial":  7,
+                      "kind":  "freeze_collapse"
+                  },
+                  {
+                      "label":  "걷기",
+                      "time":  "15:52:23.088",
+                      "trial":  8,
+                      "kind":  "stop_stand"
+                  },
+                  {
+                      "label":  "멈춰서기",
+                      "time":  "15:52:41.233",
+                      "trial":  8,
+                      "kind":  "stop_stand"
+                  },
+                  {
+                      "label":  "걷기",
+                      "time":  "15:52:49.567",
+                      "trial":  8,
+                      "kind":  "stop_stand"
+                  },
+                  {
+                      "label":  "걷기",
+                      "time":  "15:53:07.564",
+                      "trial":  9,
+                      "kind":  "dizzy_collapse"
+                  },
+                  {
+                      "label":  "서기",
+                      "time":  "15:53:25.726",
+                      "trial":  9,
+                      "kind":  "dizzy_collapse"
+                  },
+                  {
+                      "label":  "어지럼",
+                      "time":  "15:53:32.566",
+                      "trial":  9,
+                      "kind":  "dizzy_collapse"
+                  },
+                  {
+                      "label":  "매트앉기",
+                      "time":  "15:53:43.331",
+                      "trial":  9,
+                      "kind":  "dizzy_collapse"
+                  },
+                  {
+                      "label":  "일어나기",
+                      "time":  "15:53:54.999",
+                      "trial":  9,
+                      "kind":  "dizzy_collapse"
+                  },
+                  {
+                      "label":  "걷기",
+                      "time":  "15:54:05.468",
+                      "trial":  10,
+                      "kind":  "unsteady_fall"
+                  },
+                  {
+                      "label":  "비틀",
+                      "time":  "15:54:23.597",
+                      "trial":  10,
+                      "kind":  "unsteady_fall"
+                  },
+                  {
+                      "label":  "매트앉기",
+                      "time":  "15:54:32.654",
+                      "trial":  10,
+                      "kind":  "unsteady_fall"
+                  },
+                  {
+                      "label":  "일어나기",
+                      "time":  "15:54:44.330",
+                      "trial":  10,
+                      "kind":  "unsteady_fall"
+                  },
+                  {
+                      "label":  "끝",
+                      "time":  "15:54:54.834",
+                      "trial":  null,
+                      "kind":  null
+                  }
+              ]
+}

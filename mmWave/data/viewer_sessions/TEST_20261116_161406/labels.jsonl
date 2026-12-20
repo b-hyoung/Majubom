@@ -1,0 +1,2 @@
+{"t": 1794813746.663, "tid": 19, "event": "track_end", "truth": null}
+{"t": 1794813746.663, "event": "track_gone", "tid": 19, "pos": [2.17, 2.35], "text": "19번이 사라졌습니다.", "check": false}
